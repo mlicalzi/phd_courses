@@ -41,8 +41,14 @@ title: PhD Courses | SECS-S06
 {% for group in groups %}
 <section id="{{ group.name | slugify }}" class="uni">
   <h2 class="year-heading">{{ group.items.first.university | escape }}</h2>
+  {%- comment -%} One block per PhD programme of this university, in file order. Courses without a programme go in an unlabelled block. {%- endcomment -%}
+  {% assign programs = group.items | map: 'program' | uniq %}
+  {% for p in programs %}
+  {% if p and p != '' %}{% assign items = group.items | where: 'program', p %}{% else %}{% assign items = group.items | where_exp: 'c', 'c.program == nil or c.program == ""' %}{% endif %}
+  <div class="program">
+  {% if p and p != '' %}<h3 class="program-heading">{{ p | escape }}</h3>{% endif %}
   <ul class="thesis-list">
-    {% for c in group.items %}
+    {% for c in items %}
     <li class="course" id="{{ c.university | slugify }}-{{ c.title | slugify }}">
       <div class="thesis-title">{% if c.url and c.url != '' %}<a href="{{ c.url }}" target="_blank" rel="noreferrer">{{ c.title | escape }}</a>{% else %}<span class="title-plain">{{ c.title | escape }}</span>{% endif %}</div>
       <div class="thesis-meta">
@@ -86,5 +92,7 @@ title: PhD Courses | SECS-S06
     </li>
     {% endfor %}
   </ul>
+  </div>
+  {% endfor %}
 </section>
 {% endfor %}

@@ -109,6 +109,7 @@
 - id: UniVe 
   university: Università Ca' Foscari Venezia
   program: PhD in Economics
+  program_url: https://www.unive.it/web/en/64/home
   title: Advanced Microeconomics
   instructor: 
     - Marco LiCalzi
@@ -123,6 +124,7 @@
 - id: UniVe 
   university: Università Ca' Foscari Venezia
   program: PhD in Economics
+  program_url: https://www.unive.it/web/en/64/home
   title: Computational Methods for Socio-Economic Applications
   instructor: 
     - Paolo Pellizzari
@@ -137,6 +139,7 @@
 - id: UniVe 
   university: Università Ca' Foscari Venezia
   program: PhD in Management
+  program_url: https://www.unive.it/web/en/159/home
   title: Mathematics for Modelling in Management
   instructor: 
     - Marco Tolotti
@@ -151,6 +154,7 @@
 - id: UniVr
   university: Università di Verona
   program: Dottorato in Economia e Finanza
+  program_url: https://phd.uniroma1.it/web/MODELLI-PER-L'ECONOMIA,-IL-TERRITORIO-E-LA-FINANZA_nD4045_IT.aspx
   title: Continuous Time Econometrics
   instructor: 
     - Cecilia Mancini
@@ -166,6 +170,7 @@
 - id: UniVr
   university: Università di Verona
   program: Dottorato in Economia e Finanza
+  program_url: https://phd.uniroma1.it/web/MODELLI-PER-L'ECONOMIA,-IL-TERRITORIO-E-LA-FINANZA_nD4045_IT.aspx
   title: Stochastic Optimization and Control 
   instructor: 
     - Athena Picarelli

@@ -154,7 +154,7 @@
 - id: UniVr
   university: Università di Verona
   program: Dottorato in Economia e Finanza
-  program_url: https://phd.uniroma1.it/web/MODELLI-PER-L'ECONOMIA,-IL-TERRITORIO-E-LA-FINANZA_nD4045_IT.aspx
+  program_url: https://www.corsi.univr.it/?ent=cs&id=1008&lang=en
   title: Continuous Time Econometrics
   instructor: 
     - Cecilia Mancini
@@ -170,7 +170,7 @@
 - id: UniVr
   university: Università di Verona
   program: Dottorato in Economia e Finanza
-  program_url: https://phd.uniroma1.it/web/MODELLI-PER-L'ECONOMIA,-IL-TERRITORIO-E-LA-FINANZA_nD4045_IT.aspx
+  program_url: https://www.corsi.univr.it/?ent=cs&id=1008&lang=en
   title: Stochastic Optimization and Control 
   instructor: 
     - Athena Picarelli

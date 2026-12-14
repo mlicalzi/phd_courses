@@ -68,6 +68,15 @@ h2.year-heading {
   color: #1f2937;
 }
 
+/* PhD programme heading, between the university and its courses */
+h3.program-heading {
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-top: 1.25rem;
+  margin-bottom: 0.25rem;
+  color: #374151;
+}
+
 /* Thesis List Items (Bulletless Cards) */
 ul.thesis-list {
   list-style: none;
@@ -240,6 +249,7 @@ details.thesis-more h4 {
 .prose p { margin: 0; }
 
 li.course[hidden],
+div.program[hidden],
 section.uni[hidden] {
   display: none;
 }

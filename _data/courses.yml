@@ -74,6 +74,7 @@
 - id: UniRoma1 
   university: Università Roma Sapienza
   program: Dottorato in Modelli per l'Economia, il Territorio e la Finanza
+  program_url: https://phd.uniroma1.it/web/MODELLI-PER-L'ECONOMIA,-IL-TERRITORIO-E-LA-FINANZA_nD4045_IT.aspx
   title: Mathematical Finance
   instructor: 
     - Claudia Ceci
@@ -90,6 +91,7 @@
 - id: UniRoma2 
   university: Università di Roma Tor Vergata
   program: PhD in Economics and Finance
+  program_url: https://economia.uniroma2.it/phd/ef/
   title: Mathematical Finance
   instructor: 
     - Katia Colaneri

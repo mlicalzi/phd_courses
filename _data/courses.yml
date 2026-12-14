@@ -25,6 +25,7 @@
 - id: UniBg 
   university: Università di Bergamo
   program: PhD in Analytics for Economics and Management
+  program_url: https://corsi.unibs.it/en/phd-aem
   title: Analytical Methods for Economics and Finance
   instructor: 
     - Giorgia Oggioni
@@ -40,6 +41,7 @@
 - id: UnInsubria 
   university: Università dell’Insubria
   program: PhD in Methods and Models for Economic Decisions
+  program_url: https://www.uninsubria.eu/course-catalogue/course-list/methods-and-models-economic-decisions-xlii-cycle
   title: Advanced Mathematical Methods for Economic Decisions
   instructor: 
     - Elisa Mastrogiacomo
@@ -55,6 +57,7 @@
 - id: UniPa 
   university: Università di Palermo
   program: PhD in Economics, Business and Statistics
+  program_url: https://www.unipa.it/dipartimenti/seas/dottorati/scienzeeconomicheestatistiche
   title: Practical Financial Optimization
   instructor: 
     - Andrea Consiglio

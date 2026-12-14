@@ -70,11 +70,15 @@ h2.year-heading {
 
 /* PhD programme heading, between the university and its courses */
 h3.program-heading {
+  display: inline-block;
   font-size: 1.15rem;
   font-weight: 600;
   margin-top: 1.25rem;
-  margin-bottom: 0.25rem;
+  margin-bottom: 0.5rem;
+  padding: 0.5rem 0.75rem;
   color: #374151;
+  border: 2px solid #1e3a8a;
+  border-radius: 6px;
 }
 
 h3.program-heading a {

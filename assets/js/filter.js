@@ -8,6 +8,7 @@
   var counter = document.getElementById("result-count");
   var empty = document.getElementById("no-results");
   var sections = Array.prototype.slice.call(document.querySelectorAll("section.uni"));
+  var programs = Array.prototype.slice.call(document.querySelectorAll("div.program"));
   var courses = Array.prototype.slice.call(document.querySelectorAll("li.course"));
   var pills = Array.prototype.slice.call(document.querySelectorAll(".year-nav a[data-section]"));
 
@@ -35,6 +36,7 @@
       }
     });
 
+    programs.forEach(function (p) { p.hidden = !p.querySelector("li.course:not([hidden])"); });
     sections.forEach(function (s) { s.hidden = !perSection[s.id]; });
     pills.forEach(function (a) { a.classList.toggle("dim", !perSection[a.dataset.section]); });
 

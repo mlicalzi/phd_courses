@@ -77,6 +77,15 @@ h3.program-heading {
   color: #374151;
 }
 
+h3.program-heading a {
+  color: #1d4ed8;
+  text-decoration: none;
+}
+
+h3.program-heading a:hover {
+  text-decoration: underline;
+}
+
 /* Thesis List Items (Bulletless Cards) */
 ul.thesis-list {
   list-style: none;

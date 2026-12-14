@@ -46,7 +46,8 @@ title: PhD Courses | SECS-S06
   {% for p in programs %}
   {% if p and p != '' %}{% assign items = group.items | where: 'program', p %}{% else %}{% assign items = group.items | where_exp: 'c', 'c.program == nil or c.program == ""' %}{% endif %}
   <div class="program">
-  {% if p and p != '' %}<h3 class="program-heading">{{ p | escape }}</h3>{% endif %}
+  {% if p and p != '' %}{% assign purl = items.first.program_url %}
+  <h3 class="program-heading">{% if purl and purl != '' %}<a href="{{ purl }}" target="_blank" rel="noreferrer">{{ p | escape }}</a>{% else %}{{ p | escape }}{% endif %}</h3>{% endif %}
   <ul class="thesis-list">
     {% for c in items %}
     <li class="course" id="{{ c.university | slugify }}-{{ c.title | slugify }}">

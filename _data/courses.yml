@@ -71,7 +71,7 @@
 
 - id: UniBs
   university: Università degli Studi di Brescia
-  program: Dottorato in Modelli e Metodi per l’Economia e il Management – Analytics for Economics and Management (AEM)
+  program: PhD in Analytics for Economics and Management
   program_url: https://corsi.unibs.it/en/phd-aem
   title: Quantitative Microeconomics
   instructor:
@@ -203,12 +203,11 @@
     - Michele Tumminello
   url: https://www.unipa.it/dipartimenti/seas/dottorati/economicsbusinessandstatistics/attivitaformative.html
   hours: 15
-  period: "Settembre 2026"
+  period: "Sep."
   intensive: Y
   in_person: Y
   syllabus: https://www.unipa.it/dipartimenti/seas/dottorati/economicsbusinessandstatistics/.content/documenti/attivita_formative_2425/PhD_thematic_course_Simonetti-Tumminello_2024-2025_FINAL.pdf
-  notes: Il corso è condiviso con il dottorato in Quantum Artificial Intelligence
-
+  notes: Course is shared with PhD in Quantum Artificial Intelligence
 
 - id: UniRoma1
   university: Università Roma Sapienza
@@ -298,7 +297,7 @@
   instructor: 
     - Cecilia Mancini
     - Chiara Amorino
-  url: https://www.corsi.univr.it/?ent=cs&id=1008&menu=studiare&tab=insegnamenti&codiceCs=DR-EF226&codins=dt001089&aa=2026/2027&lang=en
+  url: https://www.corsi.univr.it/?ent=cs&id=1008&menu=studiare&tab=insegnamenti&lang=en
   hours: 20
   period: "Oct.-Dec."
   intensive: N
@@ -313,10 +312,88 @@
   title: Stochastic Optimization and Control 
   instructor: 
     - Athena Picarelli
-  url: https://www.corsi.univr.it/?ent=cs&id=1008&menu=studiare&tab=insegnamenti&codiceCs=DR-EF226&codins=dt001092&aa=2026/2027&lang=en
+  url: https://www.corsi.univr.it/?ent=cs&id=1008&menu=studiare&tab=insegnamenti&lang=en
   hours: 20
   period: "Jan.-Mar."
   intensive: N
   in_person: Y
   online: Y
   syllabus: https://www.corsi.univr.it/?ent=cs&id=1008&menu=studiare&tab=insegnamenti&codiceCs=DR-EF226&codins=dt001092&aa=2026/2027&lang=en
+
+- id: UniVr
+  university: Università degli Studi di Verona
+  program: Dottorato in Economia e Finanza
+  program_url: https://www.corsi.univr.it/?ent=cs&id=1008&lang=en
+  title: Game Theory
+  instructor:
+    - Francesco De Sinopoli
+  url: https://www.corsi.univr.it/?ent=cs&id=1008&menu=studiare&tab=insegnamenti&lang=en
+  hours: 20
+  period: "I term (ott-dic)"
+  intensive: N
+  in_person: Y
+  online: N
+  syllabus: https://www.corsi.univr.it/?ent=cs&id=1008&menu=studiare&tab=insegnamenti&codiceCs=DR-EF226&codins=dt001528&aa=2026/2027&lang=en
+
+- id: UniVr
+  university: Università degli Studi di Verona
+  program: Dottorato in Economia e Finanza
+  program_url: https://www.corsi.univr.it/?ent=cs&id=1008&lang=en
+  title: Mathematical Statistics
+  instructor:
+    - Catia Scricciolo
+  url: https://www.corsi.univr.it/?ent=cs&id=1008&menu=studiare&tab=insegnamenti&lang=en
+  hours: 20
+  period: "Oct.-Dec."
+  intensive: N
+  in_person: Y
+  online: N
+  syllabus: https://www.corsi.univr.it/?ent=cs&id=1008&menu=studiare&tab=insegnamenti&codiceCs=DR-EF226&codins=dt001090&aa=2026/2027&lang=en
+
+- id: UniVr
+  university: Università degli Studi di Verona
+  program: Dottorato in Economia e Finanza
+  program_url: https://www.corsi.univr.it/?ent=cs&id=1008&lang=en
+  title: Financial Time Series
+  instructor:
+    - Giuseppe Buccheri
+    - Lorenzo Frattarolo
+  url: https://www.corsi.univr.it/?ent=cs&id=1008&menu=studiare&tab=insegnamenti&lang=en
+  hours: 20
+  period: "Jan.-Mar."
+  intensive: N
+  in_person: Y
+  online: Y
+  syllabus: https://www.corsi.univr.it/?ent=cs&id=1008&menu=studiare&tab=insegnamenti&codiceCs=DR-EF226&codins=dt001091&aa=2026/2027&lang=en
+  
+- id: UniVr
+  university: Università degli Studi di Verona
+  program: Dottorato in Economia e Finanza
+  program_url: https://www.corsi.univr.it/?ent=cs&id=1008&lang=en
+  title: Financial Mathematics
+  instructor:
+    - Alessandro Gnoatto
+  url: https://www.corsi.univr.it/?ent=cs&id=1008&menu=studiare&tab=insegnamenti&lang=en
+  hours: 20
+  period: "Apr.-Jun."
+  intensive: N
+  in_person: Y
+  online: Y
+  syllabus: https://www.corsi.univr.it/?ent=cs&id=1008&menu=studiare&tab=insegnamenti&codiceCs=DR-EF226&codins=dt001093&aa=2026/2027&lang=en
+
+- id: UniVr
+  university: Università degli Studi di Verona
+  program: Dottorato in Economia e Finanza
+  program_url: https://www.corsi.univr.it/?ent=cs&id=1008&lang=en
+  title: Stochastic Processes in Finance
+  instructor:
+    - Sara Svaluto-Ferro
+  url: https://www.corsi.univr.it/?aa=2026%2F2027&codiceCs=DR-EF226&codins=dt001094&ent=cs&id=1008&lang=en&menu=studiare&tab=insegnamenti
+  hours: 20
+  period: "III term (apr-giu)"
+  intensive: no (circa 3 settimane)
+  in_person: Y
+  online: Y
+  syllabus: |-
+    Il corso tratta gli sviluppi recenti dei processi stocastici nell'ambito della finanza, con particolare attenzione ai processi di Markov. Nella prima parte del corso gli studenti familiarizzeranno con i processi di Markov e le relative tecniche matematiche. Nella seconda parte si tratteranno le principali applicazioni dei processi di Markov in finanza.
+

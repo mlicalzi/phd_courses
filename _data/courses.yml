@@ -22,6 +22,57 @@
 # boolean false/true. The page prints them back as No/Yes anyway, but quoting keeps exactly
 # what the university wrote ("No", "Sì", "SI, obbligatoria", "Su richiesta").
 
+- id: SNS
+  university: Scuola Normale Superiore
+  program: Dottorato in Metodi Computazionali e Modelli Matematici per le Scienze e la Finanza
+  program_url: https://www.sns.it/en/computational-methods-and-mathematical-models-sciences-and-finance
+  title: Quantitative Finance
+  instructor:
+    - Fabrizio Lillo
+    - Giorgio Rizzini
+    - Giorgio Bormetti
+  url: 
+  hours: 65
+  period: "Nov.-Feb."
+  intensive: N
+  in_person: Y
+  online: Y
+  syllabus: https://www.sns.it/en/corsoinsegnamento/quantitative-finance
+
+- id: SNS
+  university: Scuola Normale Superiore
+  program: Dottorato in Metodi Computazionali e Modelli Matematici per le Scienze e la Finanza
+  program_url: https://www.sns.it/en/computational-methods-and-mathematical-models-sciences-and-finance
+  title: Mathematical Models for Quantitative Finance
+  instructor:
+    - Fabrizio Lillo
+    - Adele Ravagnani
+  url: 
+  hours: 40
+  period: "Jan.-Mar."
+  intensive: N
+  in_person: Y
+  online: Y
+  syllabus: https://www.sns.it/en/corsoinsegnamento/mathematical-models-quantitative-finance
+
+- id: SNS
+  university: Scuola Normale Superiore
+  program: Dottorato in Metodi Computazionali e Modelli Matematici per le Scienze e la Finanza
+  program_url: https://www.sns.it/en/computational-methods-and-mathematical-models-sciences-and-finance
+  title: Machine Learning and Artificial Intelligence for Quantitative Finance
+  instructor:
+    - Fabrizio Lillo
+    - Giulia Livieri
+    - Piero Mazzarisi
+    - Adele Ravagnani
+  url: 
+  hours: 30
+  period: "Apr.-May"
+  intensive: N
+  in_person: Y
+  online: Y
+  syllabus: https://www.sns.it/en/corsoinsegnamento/machine-learning-and-artificial-intelligence-quantitative-finance
+
 - id: UniBs
   university: Università di Brescia
   program: PhD in Analytics for Economics and Management

@@ -148,7 +148,7 @@
   online: N
   syllabus: https://drive.google.com/file/d/1DodIVMBlP1MymnMxMHDt2U_WStQDtgij/view
 
-- id: UniFG
+- id: UniFg
   university: Università di Foggia
   program: Dottorato di ricerca in Metodi quantitativi per economia, ambiente e salute
   program_url: https://www.medicina.unifg.it/en/study/phds/dipartimento-di-medicina-clinica-e-sperimentale/quantitative-methods-economics
@@ -211,6 +211,24 @@
   online: N
   syllabus: https://drive.google.com/file/d/1dMnfn-MoOgDiWp0NSyPmy1KLcvICNLBe/view
  
+- id: UniMoRe
+  university: Università degli Studi di Modena e Reggio Emilia
+  program: PhD in Labour, Development and Innovation
+  program_url: https://www.unimore.it/en/education/postgraduate-courses/labour-development-and-innovation
+  title: Research Methods
+  instructor:
+    - Barbara Pistoresi
+    - Maddalena Cavicchioli
+    - Silvia Muzzioli
+  url: https://www.phdlavorosviluppoinnovazione.unimore.it/wp-content/uploads/2026/12/DEF_Programma-formativo_26.27.pdf
+  hours: "18 mandatory hours, chosen from 13 modules of 3 hours each"
+  period: "Jan.-Feb."
+  intensive: N
+  in_person: Y
+  online: 
+  syllabus: The course offers a reflection on statistical and econometric methods for data analysis in the social sciences. |
+     It includes lectures amd seminar activities. Topics are listed on p. 18 at https://www.phdlavorosviluppoinnovazione.unimore.it/wp-content/uploads/2026/12/DEF_Programma-formativo_26.27.pdf
+
 - id: UnInsubria
   university: Università dell’Insubria
   program: PhD in Methods and Models for Economic Decisions

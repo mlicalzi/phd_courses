@@ -22,6 +22,19 @@
 # boolean false/true. The page prints them back as No/Yes anyway, but quoting keeps exactly
 # what the university wrote ("No", "Sì", "SI, obbligatoria", "Su richiesta").
 
+- id: EUI
+  university: European University Institute
+  program: Doctoral Programme in Economics
+  program_url: https://www.eui.eu/apply?id=doctoral-programme-in-economics
+  title: Mathematics
+  instructor:
+    - Antonio Villanacci
+  url: https://www.eui.eu/en/academic-units/department-of-economics/courses
+  period: "Aug.-Sept"
+  in_person: Y
+  online: N
+  syllabus: https://www.eui.eu/DepartmentsAndCentres/academic-catalogue/Course-detail?course_id=ECO-CO-MATHS
+
 - id: SNS
   university: Scuola Normale Superiore
   program: Dottorato in Metodi Computazionali e Modelli Matematici per le Scienze e la Finanza
@@ -135,6 +148,69 @@
   online: N
   syllabus: https://drive.google.com/file/d/1DodIVMBlP1MymnMxMHDt2U_WStQDtgij/view
 
+- id: UniFG
+  university: Università di Foggia
+  program: Dottorato di ricerca in Metodi quantitativi per economia, ambiente e salute
+  program_url: https://www.medicina.unifg.it/en/study/phds/dipartimento-di-medicina-clinica-e-sperimentale/quantitative-methods-economics
+  title: Strategic Decisions in Economy, Environment and Health
+  instructor:
+    - Luca Grilli
+    - Marta Biancardi
+    - Gerarda Fattorusso
+  period: "Jan."
+  in_person: Y
+  online: Y
+  syllabus: Static games. Iterated Dominance. Nash equilibrium |
+    Dynamic games. Subgame Perfection. Backward Induction. Applications |
+    Introduction to Decision Theory. Expected Utility |
+    Multi-Criteria Decision Making; methods (AHP and their evolutions) and applications
+
+- id: UniFi
+  university: Università degli Studi di Firenze
+  program: PhD in Development Economics and Local Systems (DELoS)
+  program_url: https://www.phd-delos.unifi.it/
+  title: Math Refresh
+  instructor:
+    - Gianluca Iannucci
+  url: https://www.phd-delos.unifi.it/vp-209-courses-list.html
+  hours: 6
+  period: "I semestre"
+  intensive: N
+  in_person: Y
+  online: N
+  syllabus: Ottimizzazione vincolata in più variabili
+
+- id: UniFi
+  university: Università degli Studi di Firenze
+  program: PhD in Social Sciences for Sustainability and Wellbeing (S3W)
+  program_url: https://www.s3w.unifi.it/
+  title: Environmental Insurance
+  instructor:
+    - Gianluca Iannucci
+    - Ilaria Colivicchi
+  url: https://www.s3w.unifi.it/vp-6-topic-courses.html
+  hours: 8
+  period: "I semestre"
+  intensive: N
+  in_person: Y
+  online: N
+  syllabus: Demand for environmental insurance. Weather index policies.
+ 
+- id: UniFi
+  university: Università degli Studi di Firenze
+  program: Dottorato in Matematica, Informatica, Statistica
+  program_url: https://www.phdmatinfstat.unifi.it/
+  title: "Financial Risk Measures: Mathematical and Statistical Aspects"
+  instructor:
+    - Giacomo Scandolo
+  url: https://www.phdmatinfstat.unifi.it/p125.html
+  hours: 20
+  period: "Jan.-Feb."
+  intensive: N
+  in_person: Y
+  online: N
+  syllabus: https://drive.google.com/file/d/1dMnfn-MoOgDiWp0NSyPmy1KLcvICNLBe/view
+ 
 - id: UnInsubria
   university: Università dell’Insubria
   program: PhD in Methods and Models for Economic Decisions

@@ -275,6 +275,36 @@
   syllabus: https://www.unive.it/data/course/585614/programma
 
 - id: UniVe
+  university: Università Ca’ Foscari Venezia
+  program: PhD in Economics
+  program_url: https://www.unive.it/web/en/64/home
+  title: Advanced Macro and Financial Theory
+  instructor:
+    - Piero Gottardi
+  url: https://www.unive.it/data/course/753805
+  hours: 30
+  period: "Apr.-May"
+  intensive: N
+  in_person: Y
+  online: N
+  syllabus: https://www.unive.it/data/course/585613/programma
+
+- id: UniVe
+  university: Università Ca’ Foscari Venezia
+  program: PhD in Management
+  program_url: https://www.unive.it/web/en/159/home
+  title: Principles of Organizational Economics
+  instructor:
+    - Marco LiCalzi
+  url: https://www.unive.it/data/course/747205
+  hours: 30
+  period: "Sep.-Oct."
+  intensive: N
+  in_person: Y
+  online: N
+  syllabus: https://www.unive.it/data/course/747205/programma
+  
+- id: UniVe
   university: Università Ca' Foscari Venezia
   program: PhD in Management
   program_url: https://www.unive.it/web/en/159/home
@@ -390,10 +420,8 @@
     - Sara Svaluto-Ferro
   url: https://www.corsi.univr.it/?aa=2026%2F2027&codiceCs=DR-EF226&codins=dt001094&ent=cs&id=1008&lang=en&menu=studiare&tab=insegnamenti
   hours: 20
-  period: "III term (apr-giu)"
-  intensive: no (circa 3 settimane)
+  period: "Apr.-Jun."
+  intensive: N
   in_person: Y
   online: Y
-  syllabus: |-
-    Il corso tratta gli sviluppi recenti dei processi stocastici nell'ambito della finanza, con particolare attenzione ai processi di Markov. Nella prima parte del corso gli studenti familiarizzeranno con i processi di Markov e le relative tecniche matematiche. Nella seconda parte si tratteranno le principali applicazioni dei processi di Markov in finanza.
-
+  syllabus: https://www.corsi.univr.it/?ent=cs&id=1008&menu=studiare&tab=insegnamenti&codiceCs=DR-EF226&codins=dt001094&aa=2026/2027&lang=en

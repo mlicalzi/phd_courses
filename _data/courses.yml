@@ -148,6 +148,59 @@
   online: N
   syllabus: https://drive.google.com/file/d/1DodIVMBlP1MymnMxMHDt2U_WStQDtgij/view
 
+- id: UniCatt
+  university: Università Cattolica del Sacro Cuore
+  program: Ph.D. in Economics and Finance
+  program_url: https://dottorati.unicatt.it/corsi/economics-and-finance.html
+  title: Asset Pricing Theory
+  instructor:
+    - Alessandro Sbuelz
+  url: https://dottorati.unicatt.it/corsi/economics-and-finance/courses/first-year.html
+  hours: 16
+  period: "May-Jun."
+  intensive: N
+  in_person: Y
+  online: N
+  syllabus: Continuous-time asset pricing theory. Pricing underlying long-dated assets; 
+     trading strategies, martingales, and arbitrage; state-price densities (stochastic discount factors); |
+     absence of arbitrage opportunities and equivalent martingale measures; dynamic replication and no-arbitrage pricing; |
+     equilibrium with a representative agent (consumption-based CAPM); American options and leveraged corporate valuation.
+
+- id: UniCatt
+  university: Università Cattolica del Sacro Cuore
+  program: Ph.D. in Economics and Finance
+  program_url: https://dottorati.unicatt.it/corsi/economics-and-finance.html
+  title: Advanced Asset Pricing
+  instructor:
+    - Andrea Tarelli
+    - Davide Radi
+  url: https://dottorati.unicatt.it/corsi/economics-and-finance/courses/second-year.html
+  hours: 16
+  period: "Oct.-Dec."
+  intensive: N
+  in_person: Y
+  online: N
+  syllabus: No-arbitrage interest-rate and credit-risk modeling. |
+    Dynamics of the interest term structure and no-arbitrage bond pricing; |
+    advanced no-arbitrage term structure models; credit risk modeling; systemic risk modeling
+
+- id: UniCatt
+  university: Università Cattolica del Sacro Cuore
+  program: Ph.D. in Economics and Finance
+  program_url: https://dottorati.unicatt.it/corsi/economics-and-finance.html
+  title: Asset Pricing Theory II
+  instructor:
+    - Andrea Tarelli
+  url: https://dottorati.unicatt.it/corsi/economics-and-finance/courses/first-year.html
+  hours: 8
+  period: "May-Jun."
+  intensive: N
+  in_person: Y
+  online: N
+  syllabus: Consumption-based asset pricing. |
+    Discrete-time consumption-based asset pricing; preferences beyond expected utility; |
+    consumption-based pricing with preference shocks
+    
 - id: UniFg
   university: Università di Foggia
   program: Dottorato di ricerca in Metodi quantitativi per economia, ambiente e salute
@@ -212,7 +265,7 @@
   syllabus: https://drive.google.com/file/d/1dMnfn-MoOgDiWp0NSyPmy1KLcvICNLBe/view
  
 - id: UniMoRe
-  university: Università degli Studi di Modena e Reggio Emilia
+  university: Università di Modena e Reggio Emilia
   program: PhD in Labour, Development and Innovation
   program_url: https://www.unimore.it/en/education/postgraduate-courses/labour-development-and-innovation
   title: Research Methods
@@ -226,8 +279,7 @@
   intensive: N
   in_person: Y
   online: 
-  syllabus: The course offers a reflection on statistical and econometric methods for data analysis in the social sciences. |
-     It includes lectures amd seminar activities. Topics are listed on p. 18 at https://www.phdlavorosviluppoinnovazione.unimore.it/wp-content/uploads/2026/12/DEF_Programma-formativo_26.27.pdf
+  syllabus: https://www.phdlavorosviluppoinnovazione.unimore.it/wp-content/uploads/2026/12/DEF_Programma-formativo_26.27.pdf
 
 - id: UnInsubria
   university: Università dell’Insubria
@@ -237,7 +289,7 @@
   instructor: 
     - Elisa Mastrogiacomo
     - Marco Tarsia
-  url: 
+  url: https://www.phdlavorosviluppoinnovazione.unimore.it/wp-content/uploads/2026/12/DEF_Programma-formativo_26.27.pdf
   hours: 10-12
   period: "Nov.-Dec."
   intensive: 

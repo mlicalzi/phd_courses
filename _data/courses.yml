@@ -427,19 +427,82 @@
   university: Università di Roma Tor Vergata
   program: PhD in Economics and Finance
   program_url: https://economia.uniroma2.it/phd/ef/
-  title: Mathematical Finance
-  instructor: 
+  title: Quantitative Finance
+  instructor:
     - Katia Colaneri
     - Stefano Herzel
     - Paolo Pigato
     - Alessandro Ramponi
-  url: 
-  hours: 30
-  period: "Oct.-Dec."
-  intensive: 
+  url: https://economia.uniroma2.it/phd/ef/1st-year/
+  hours: 60
+  period: "Nov.-Dec."
+  intensive: Y
   in_person: Y
   online: N
-  syllabus: Stochastic calculus for finance. | Black-Scholes model. Interest Rates models.
+  syllabus: https://economia.uniroma2.it/public/phdef/files/Quantitative_Finance.pdf    https://economia.uniroma2.it/phd/ef/1st-year/
+
+- id: UniRoma2
+  university: Università di Roma Tor Vergata
+  program: PhD in Economics and Finance
+  program_url: https://economia.uniroma2.it/phd/ef/
+  title: Mathematical Methods
+  instructor:
+    - Annalisa Fabretti
+  url: https://economia.uniroma2.it/phd/ef/1st-year/
+  hours: 20
+  period: "Sep.-Oct."
+  intensive: Y
+  in_person: Y
+  online: N
+  syllabus: https://economia.uniroma2.it/public/phdef/files/Fabretti.pdf
+
+- id: UniRoma2
+  university: Università i Roma Tor Vergata
+  program: PhD in Economics and Finance
+  program_url: https://economia.uniroma2.it/phd/ef/
+  title: Reinforcement Learning in Economics and Finance
+  instructor:
+    - Jodi Dianetti
+  url: https://economia.uniroma2.it/phd/ef/2nd-year/
+  hours: 18
+  period: "II semestre"
+  intensive: Y
+  in_person: Y
+  online: Y
+  syllabus: This course provides a mathematically grounded introduction to reinforcement learning (RL), with particular emphasis on its applications to finance and economics. 
+
+- id: UniRoma2
+  university: Università di Roma Tor Vergata
+  program: PhD in Economics and Finance
+  program_url: https://economia.uniroma2.it/phd/ef/
+  title: Probability Theory
+  instructor:
+    - Paolo Gibilisco
+  url: https://economia.uniroma2.it/phd/ef/1st-year/
+  hours: 20
+  period: "Sep.-Oct."
+  intensive: Y
+  in_person: Y
+  online: N
+  syllabus: https://economia.uniroma2.it/public/phdef/files/Syllabus_Probability.pdf
+
+- id: UniRoma2
+  university: Università di Roma Tor Vergata
+  program: PhD in Economics and Finance
+  program_url: https://economia.uniroma2.it/phd/ef/
+  title: Differential and difference equations
+  instructor:
+    - Elisabetta Tessitore
+  url: https://economia.uniroma2.it/phd/ef/1st-year/
+  hours: 20
+  period: "Nov.-Dec."
+  intensive: Y
+  in_person: Y
+  online: N
+  syllabus: First-order differential equations, Cauchy's Theorem, definitions and examples. | 
+     Methods for solving separable variables and linear differential equations. | 
+     Higher order differential equations and systems of differential equations, stability and Routh's Theorem. | 
+     Difference equations and systems of difference equations, stability and Schur's Theorem.
 
 - id: UniVe
   university: Università Ca' Foscari Venezia
@@ -472,7 +535,7 @@
   syllabus: https://www.unive.it/data/course/585614/programma
 
 - id: UniVe
-  university: Università Ca’ Foscari Venezia
+  university: Università Ca' Foscari Venezia
   program: PhD in Economics
   program_url: https://www.unive.it/web/en/64/home
   title: Advanced Macro and Financial Theory
@@ -487,7 +550,7 @@
   syllabus: https://www.unive.it/data/course/585613/programma
 
 - id: UniVe
-  university: Università Ca’ Foscari Venezia
+  university: Università Ca' Foscari Venezia
   program: PhD in Management
   program_url: https://www.unive.it/web/en/159/home
   title: Principles of Organizational Economics

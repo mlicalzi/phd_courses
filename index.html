@@ -42,9 +42,10 @@ title: PhD Courses | SECS-S06
 <section id="{{ group.name | slugify }}" class="uni">
   <h2 class="year-heading">{{ group.items.first.university | escape }}</h2>
   {%- comment -%} One block per PhD programme of this university, in file order. Courses without a programme go in an unlabelled block. {%- endcomment -%}
-  {% assign programs = group.items | map: 'program' | uniq %}
+  {% assign programs = group.items | map: 'program' | uniq | sort_natural %}
   {% for p in programs %}
   {% if p and p != '' %}{% assign items = group.items | where: 'program', p %}{% else %}{% assign items = group.items | where_exp: 'c', 'c.program == nil or c.program == ""' %}{% endif %}
+  {% assign items = items | sort_natural: 'title' %}
   <div class="program">
   {% if p and p != '' %}{% assign purl = items.first.program_url %}
   <h3 class="program-heading">{% if purl and purl != '' %}<a href="{{ purl }}" target="_blank" rel="noreferrer">{{ p | escape }}</a>{% else %}{{ p | escape }}{% endif %}</h3>{% endif %}

@@ -404,6 +404,71 @@
   online: N
   syllabus: https://www.phdlavorosviluppoinnovazione.unimore.it/wp-content/uploads/2026/12/DEF_Programma-formativo_26.27.pdf
 
+- id: UniPg
+  university: Università degli Studi di Perugia
+  program: Dottorato in Economia, Istituzioni, Imprese e Metodi Quantitativi
+  program_url: https://econ.unipg.it/didattica/dottorati-di-ricerca/dottorato-di-ricerca-in-economia-istituzioni-imprese-e-metodi-quantitativi
+  title: Graphical Markov Models
+  instructor:
+    - Elena Stanghellini
+  hours: 12
+  intensive: N
+  in_person: Y
+
+- id: UniPg
+  university: Università degli Studi di Perugia
+  program: Dottorato in Economia, Istituzioni, Imprese e Metodi Quantitativi
+  program_url: https://econ.unipg.it/didattica/dottorati-di-ricerca/dottorato-di-ricerca-in-economia-istituzioni-imprese-e-metodi-quantitativi
+  title: Causal Inference and Policy Evaluation
+  instructor:
+    - Marco Doretti
+  url: 
+  hours: 12
+  intensive: N
+  in_person: Y
+  online: Y
+
+- id: UniPg
+  university: Università degli Studi di Perugia
+  program: Dottorato in Economia, Istituzioni, Imprese e Metodi Quantitativi
+  program_url: https://econ.unipg.it/didattica/dottorati-di-ricerca/dottorato-di-ricerca-in-economia-istituzioni-imprese-e-metodi-quantitativi
+  title: Optimization in Economics and Finance
+  instructor:
+    - Marco Patacca
+  url: 
+  hours: 12
+  period: "Feb.-Mar."
+  intensive: N
+  in_person: Y
+  online: N
+
+- id: UniPg
+  university: Università degli Studi di Perugia
+  program: Dottorato in Economia, Istituzioni, Imprese e Metodi Quantitativi
+  program_url: https://econ.unipg.it/didattica/dottorati-di-ricerca/dottorato-di-ricerca-in-economia-istituzioni-imprese-e-metodi-quantitativi
+  title: Mathematical Finance
+  instructor:
+    - Gianna Figà-Talamanca
+  url: 
+  hours: 12
+  period: "May-Jun."
+  intensive: N
+  in_person: Y
+  online: N
+  
+- id: UniPg
+  university: Università degli Studi di Perugia
+  program: Dottorato in Economia, Istituzioni, Imprese e Metodi Quantitativi
+  program_url: https://econ.unipg.it/didattica/dottorati-di-ricerca/dottorato-di-ricerca-in-economia-istituzioni-imprese-e-metodi-quantitativi
+  title: Advanced Statistical Models
+  instructor:
+    - Simone Del Sarto
+  url: 
+  hours: 12
+  intensive: N
+  in_person: Y
+  online: N
+  
 - id: UnInsubria
   university: Università dell’Insubria
   program: PhD in Methods and Models for Economic Decisions
@@ -412,7 +477,7 @@
   instructor:
     - Elisa Mastrogiacomo
     - Marco Tarsia
-  url: 
+  url: https://www.uninsubria.eu/course-catalogue/course-list/methods-and-models-economic-decisions-xlii-cycle
   hours: 10-12
   period: "Nov.-Dec."
   intensive:

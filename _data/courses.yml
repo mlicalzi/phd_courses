@@ -35,6 +35,124 @@
   online: N
   syllabus: https://www.eui.eu/DepartmentsAndCentres/academic-catalogue/Course-detail?course_id=ECO-CO-MATHS
 
+- id: IMT
+  university: Scuola IMT Alti Studi Lucca
+  program: PhD in Economics, Analytics and Decision Sciences (EADS)
+  program_url: https://eads.imtlucca.it
+  title: Advanced Topics in Stochastic Modeling and Statistics
+  instructor:
+    - Irene Crimaldi
+  url: https://eads.imtlucca.it/program-overview
+  hours: 12
+  period: "Apr."
+  intensive: Y
+  in_person: Y
+  online: Y
+  syllabus: Conditional expectation (definition, properties). |
+    Martingales and co. (definitions and basic properties, Burkholder transform, stopping theorem and applications, predictable compensator and Doob decomposition, some convergence results, game theory interpretation, variants). |
+    Introduction to stochastic processes with reinforcement (definition, applications, classical models, recent models, ongoing research).
+
+- id: IMT
+  university: Scuola IMT Alti Studi Lucca
+  program: PhD in Economics, Analytics and Decision Sciences (EADS)
+  program_url: https://eads.imtlucca.it
+  title: Foundations of Probability and Statistical Inference
+  instructor:
+    - Irene Crimaldi
+  url: https://eads.imtlucca.it/program-overview
+  hours: 30
+  period: "Nov.-Dec."
+  intensive: Y
+  in_person: Y
+  online: Y
+  syllabus: Probability space, random variable, expectation, variance, cumulative distribution function, discrete and absolutely continuous distributions. |
+    Random vector, distribution functions, covariance, conditional probability, independent events, order statistics. |
+    Multivariate Gaussian distribution. Copula functions. Types of convergence and somerelated important results. |
+    Mathematical Statistics (point estimation, interval estimation, hypothesis testing, introduction to Bayesian statistics).
+
+- id: IMT
+  university: Scuola IMT Alti Studi Lucca
+  program: PhD in Economics, Analytics and Decision Sciences (EADS)
+  program_url: https://eads.imtlucca.it
+  title: Markov Processes
+  instructor:
+    - Irene Crimaldi
+  url: https://eads.imtlucca.it/program-overview
+  hours: 20
+  period: "Feb.-Mar."
+  intensive: Y
+  in_person: Y
+  online: Y
+  syllabus: Markov chains. Markov processes with discrete state space and continuous time. |
+    Poisson process, Birth-Death processes and queues, Wiener process.
+
+- id: IMT
+  university: Scuola IMT Alti Studi Lucca
+  program: PhD in Economics, Analytics and Decision Sciences (EADS)
+  program_url: https://eads.imtlucca.it
+  title: MATLAB for Data Science
+  instructor:
+    - Giorgio Stefano Gnecco
+  url: https://eads.imtlucca.it/program-overview
+  hours: 20
+  period: "Mar.-Apr"
+  intensive: Y
+  in_person: Y
+  online: Y
+  syllabus: The course provides MATLAB implementations of several machine learning techniques. |
+    Introduction to MATLAB. Presentation and discussion of MATLAB code for machine learning techniques for: |
+    principal component analysis; spectral clustering; linear and polynomial regression; bias/variance trade-off; |
+    logistic regression; batch gradient descent and stochastic gradient descent for training perceptrons/multilayer neural networks; |
+    perceptrons/multilayer neural networks applied to the XOR problem; digit recognition via neural networks; |
+    backpropagation with momentum; backpropagation applied to the minimization of the cross-entropy function; |
+    spam recognition via support vector machines; matrix completion; resampling methods; bounding box identification via the quasi-Monte Carlo method; |
+    symmetry and antisymmetry in SVM training problems; trade-off between number of examples and precision of supervision in OLS, weight least squares, and fixed effects panel data models; |
+    learning with boundary conditions; learning with mixed hard/soft constraints; LQG online learning; surrogate optimization for optimal material design;| 
+    (Radial Basis Function) RBF interpolation; curve identification in the presence of curve intersections.
+
+- id: IMT
+  university: Scuola IMT Alti Studi Lucca
+  program: PhD in Economics, Analytics and Decision Sciences (EADS)
+  program_url: https://eads.imtlucca.it
+  title: Matrix Algebra
+  instructor:
+    - Giorgio Stefano Gnecco
+  url: https://eads.imtlucca.it/program-overview
+  hours: 10
+  period: "Nov.-Dec."
+  intensive: Y
+  in_person: Y
+  online: Y
+  syllabus: Systems of linear equations. Properties of systems of linear equations. |
+    Determinant and eigenvalues. Applications of eigenvalues. |
+    QR factorization, ordinary least squares problem, and variations |
+    An economic application of linear algebra (Leontief input-output model).
+
+- id: IMT
+  university: Scuola IMT Alti Studi Lucca
+  program: PhD in Economics, Analytics and Decision Sciences (EADS)
+  program_url: https://eads.imtlucca.it
+  title: Optimal Control and Differential Games
+  instructor:
+    - Giorgio Stefano Gnecco
+  url: https://eads.imtlucca.it/program-overview
+  hours: 20
+  period: "Dec.-Jan."
+  intensive: Y
+  in_person: Y
+  online: Y
+  syllabus: An economic example of an optimal control problem: the cake-eating problem. |
+    Dynamic programming and Bellman’s equations for the deterministic discrete-time case. |
+    Reachability/controllability and observability/reconstructability for time-invariant linear dynamical systems. |
+    The Hamilton-Jacobi-Bellman equation for continuous-time deterministic optimal control problems. |
+    Pontryagin’s principle for continuous-time deterministic optimal control problems. |
+    LQ optimal control in discrete time for deterministic problems. |
+    Application of dynamic programming to stochastic and inﬁnite-horizon optimal control problems in discrete time. |
+    LQ optimal control in discrete time for stochastic problems and Kalman ﬁlter. |
+    Introduction to approximate dynamic programming and reinforcement learning. |
+    An economic application of optimal control (a dynamic limit pricing model). |
+    An introduction to differential games (application to transboundary pollution).
+
 - id: SNS
   university: Scuola Normale Superiore
   program: Dottorato in Metodi Computazionali e Modelli Matematici per le Scienze e la Finanza

@@ -526,7 +526,7 @@
   period: "Sep."
   intensive: Y
   in_person: Y
-  online:
+  online: N
   syllabus: https://www.unipa.it/dipartimenti/seas/dottorati/economicsbusinessandstatistics/.content/documenti/attivita_formative_2425/PhD_thematic_course_Simonetti-Tumminello_2024-2025_FINAL.pdf
   notes: Course is shared with PhD in Quantum Artificial Intelligence
 
@@ -540,6 +540,7 @@
   hours: 12
   intensive: N
   in_person: Y
+  online: N
 
 - id: UniPg
   university: Università di Perugia

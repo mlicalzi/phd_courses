@@ -100,8 +100,7 @@
   in_person: Y
   online: Y
   syllabus: The course provides MATLAB implementations of several machine learning techniques. |
-    Introduction to MATLAB. Presentation and discussion of MATLAB code for machine learning techniques for: |
-    principal component analysis; spectral clustering; linear and polynomial regression; bias/variance trade-off; |
+    Principal component analysis; spectral clustering; linear and polynomial regression; bias/variance trade-off; |
     logistic regression; batch gradient descent and stochastic gradient descent for training perceptrons/multilayer neural networks; |
     perceptrons/multilayer neural networks applied to the XOR problem; digit recognition via neural networks; |
     backpropagation with momentum; backpropagation applied to the minimization of the cross-entropy function; |

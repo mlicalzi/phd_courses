@@ -141,7 +141,7 @@
   intensive: Y
   in_person: Y
   online: Y
-  syllabus: An economic example of an optimal control problem: the cake-eating problem. |
+  syllabus: An economic example of an optimal control problem (the cake-eating problem). |
     Dynamic programming and Bellman’s equations for the deterministic discrete-time case. |
     Reachability/controllability and observability/reconstructability for time-invariant linear dynamical systems. |
     The Hamilton-Jacobi-Bellman equation for continuous-time deterministic optimal control problems. |

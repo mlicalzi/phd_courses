@@ -397,8 +397,8 @@
   url: https://www.unimc.it/it/dottorato-di-ricerca/corsi-di-dottorato/ciclo-xlii-aa-aa-2026-2029/2026-brochure_qme_eng.pdf
   hours: 10
   period: "Nov."
-  intensive: Sí
-  in_person: sí
+  intensive: Y
+  in_person: Y
   online: N
   syllabus: Risoluzione di problemi matematico/economici con l'ausilio di MATLAB
 
@@ -412,7 +412,8 @@
   url: https://www.unimc.it/it/dottorato-di-ricerca/corsi-di-dottorato/ciclo-xlii-aa-aa-2026-2029/2026-brochure_qme_eng.pdf
   hours: 10
   period: "Jan."
-  in_person: Sí
+  intensive: Y
+  in_person: Y
   online: N
 
 - id: UniMc
@@ -425,6 +426,7 @@
   url: https://www.unimc.it/it/dottorato-di-ricerca/corsi-di-dottorato/ciclo-xlii-aa-aa-2026-2029/2026-brochure_qme_eng.pdf
   hours: 8
   period: "Feb."
+  intensive: Y
   in_person: Y
   online: N
 
@@ -570,6 +572,21 @@
   online: N
   syllabus: https://www.unipa.it/dipartimenti/seas/dottorati/economicsbusinessandstatistics/.content/documenti/attivita_formative_2425/PhD_thematic_course_Simonetti-Tumminello_2024-2025_FINAL.pdf
   notes: Course is shared with PhD in Quantum Artificial Intelligence
+
+- id: UniPd
+  university: Università i Padova
+  program: Dottorato in Scienze Matematiche – curriculum Matematica Computazionale
+  program_url: https://dottorato.math.unipd.it/prospective-students/info
+  title: Volterra Equations and Their Markovian Lifts
+  instructor:
+    - Ofelia Bonesini
+  url: https://dottorato.math.unipd.it/node/1682
+  hours: 16
+  period: "Apr."
+  intensive: Y
+  in_person: Y
+  online: Y
+  syllabus: https://www.math.unipd.it/~dottmath/corsi2027/Bonesini.pdf
 
 - id: UniPg
   university: Università di Perugia

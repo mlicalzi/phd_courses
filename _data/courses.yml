@@ -815,6 +815,105 @@
     Il percorso formativo prevede l’analisi di casi di studio e applicazioni in contesti pubblici e organizzativi complessi, con riferimento alla valutazione dell’offerta economicamente più vantaggiosa nelle gare d’appalto pubblico. 
     Le attività didattiche sono integrate dall’uso di software specialistici per l’implementazione di modelli multicriteriali.
     
+- id: UniTo
+  university: Università di Torino
+  program: PhD in Modeling and Data Science
+  program_url: https://dottorato-mds.campusnet.unito.it/do/home.pl
+  title: Time Series Analysis
+  instructor:
+    - Elvira Di Nardo
+  url: https://dottorato-mds.campusnet.unito.it/do/home.pl/View?doc=Courses_PhD.html
+  hours: 16
+  period: "Apr.- May"
+  intensive: Y
+  in_person: Y
+  online: N
+  syllabus: https://dottorato-mds.campusnet.unito.it/do/corsi.pl/Show?_id=49rk
+  
+- id: UniTo
+  university: Università di Torino
+  program: PhD in Modeling and Data Science
+  program_url: https://dottorato-mds.campusnet.unito.it/do/home.pl
+  title: Spatial Data Science
+  instructor:
+    - Rossano Schienale
+  url: https://dottorato-mds.campusnet.unito.it/do/home.pl/View?doc=Courses_PhD.html
+  hours: 12
+  in_person: Y
+  online: N
+  syllabus: https://dottorato-mds.campusnet.unito.it/do/corsi.pl/Show?_id=bl3g
+
+- id: UniTo
+  university: Università di Torino
+  program: PhD in Modeling and Data Science
+  program_url: https://dottorato-mds.campusnet.unito.it/do/home.pl
+  title: "Deep Learning: An Introduction and Some Mathematical Results"
+  instructor:
+    - Elena Issoglio
+  url: https://dottorato-mds.campusnet.unito.it/do/home.pl/View?doc=Courses_PhD.html
+  hours: 12
+  period: "Apr."
+  intensive: Y
+  in_person: Y
+  online: N
+  syllabus: https://dottorato-mds.campusnet.unito.it/do/corsi.pl/Show?_id=yrj5
+  
+- id: UniTo
+  university: Università di Torino
+  program: PhD in Comparative Analysis of Institutions, Economics and Law (IEL)
+  program_url: https://www.iel.unito.it/do/home.pl
+  title: Applied Mathematics
+  instructor:
+    - Fabio Privileggi
+  hours: 35
+  period: "Dec.-Mar."
+  intensive: N
+  in_person: Y
+  online: N
+  syllabus: Prerequisites. Numbers and number sets. Elementary proof techniques, necessary and su¢ cient conditions. Arithmetic operations, fractions, factoring, etc. Functions of one variable, elementary functions and their graphs, power, exponential and logarithm functions. Derivative and differential, Taylor series expansion of functions of one variable. Compactness, convexity and study of maxima and minima for functions of one variable. Optimization and concavity/convexity.
+
+- id: UniTo
+  university: Università di Torino
+  program: PhD in Comparative Analysis of Institutions, Economics and Law (IEL)
+  program_url: https://www.iel.unito.it/do/home.pl
+  title: Statistics and Econometrics
+  instructor:
+    - Matteo Migheli
+  hours: 30
+  period: "Dec.-Mar."
+  intensive: N
+  in_person: Y
+  online: N
+  syllabus: Descriptive statistics. Introduction to probability. Most commonly used random variables (Gaussian, Poisson, uniform). Hypothesis testing. Univariate and multivariate linear regression estimated by OLS, Log-log, log-linear, and polynomial regressions.
+
+- id: UniTo
+  university: Università di Torino
+  program: PhD in Comparative Analysis of Institutions, Economics and Law (IEL)
+  program_url: https://www.iel.unito.it/do/home.pl
+  title: Empirical Legal Studies
+  instructor:
+    - Roberto Ippoliti
+  hours: 30
+  period: "Mar.-May"
+  intensive: N
+  in_person: Y
+  online: N
+  syllabus: Identification strategies, econometric techniques, and causal inference.
+
+- id: UniTo
+   university: Università di Torino
+  program: PhD in Comparative Analysis of Institutions, Economics and Law (IEL)
+  program_url: https://www.iel.unito.it/do/home.pl
+  title: Introduction to Financial Mathematics
+  instructor:
+    - Elisa Luciano
+  hours: 24
+  period: "Mar.-May"
+  intensive: N
+  in_person: Y
+  online: N
+  syllabus: Time value of money, valuation (DCF and IRR). Financial Economics and Law (under uncertainty). Regulation (VaR, CaR and Risk Measurement). Sustainable Finance Principles (ESG and financial returns). Financial choices and CAPM. Derivatives and Hedging with derivatives, including Expected Shortfall. Interest rates types and Hedging interest rate risk.
+
 - id: UniVe
   university: Università Ca' Foscari Venezia
   program: PhD in Economics

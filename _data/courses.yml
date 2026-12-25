@@ -1042,7 +1042,7 @@
   online: Y
   syllabus: 
     Metodi deterministici per la riservazione; Valutazione market consistent delle passività; valutazione stocastica; approccio a totale run-off; Mack Model e Bootstrap; Framework one-year; Merz Wuthrich formula e Re-Reserving; SCR per reserve risk; Partial Internal Model vs Standard Formula (USP/MW); riservazione individuale
-  notes: Corso in collaborazione con l’Università Cattolica del Sacro Cuore.
+  notes: In cooperation with Università Cattolica del Sacro Cuore.
 
 - id: UniRoma1
   university: Sapienza Università di Roma
@@ -1060,7 +1060,7 @@
   syllabus: 
     La transizione verso uno stato assorbente e la probabilità di accadimento ad essa associata sono concetti basilari in vari ambiti applicativi, sia per le scienze attuariali che per la matematica finanziaria. Il corso parte dalla costruzione delle proprietà fondamentali, derivabili dalle definizioni, per poi specializzarsi alle applicazioni delle stesse per la stima della probabilità di default, sia in ambito finanziario che attuariale. |
     Per la parte finanziaria, viene introdotta la stima delle pseudo-probabilità di default dai prezzi di contratti elementari (ZCB, CB, CDS). Per la parte attuariale, viene costruito lo stimatore della probabilità di insolvenza dai dati storici riferiti ad una popolazione omogenea, in presenza di asimmetrie informative via via crescenti. Nella seconda parte del corso si affronta la versione multivariata dello stesso problema di inferenza. Per risolvere il problema, dopo una panoramica sugli approcci classici che la letteratura offre per il trattamento di un portafoglio di debitori rischiosi, viene analizzato ed esteso un modello classico della letteratura attuariale sul rischio di credito.
-  notes: Corso in collaborazione con SACE Group.
+  notes: In cooperation with SACE Group.
 
 - id: UniRoma1
   university: Sapienza Università di Roma
@@ -1093,7 +1093,7 @@
   online: Y
   syllabus: 
     Quantificazione di attività e passività nel contesto del framework market-consistent previsto dalla normativa Solvency II. Passività hedgeable e non-hedgeable. Applicazione della metodologia di Market-Consistent Actuarial Valuation per la quantificazione del rischio demografico, mediante utilizzo di modelli parziali interni (Partial Internal Models). Quantificazione del Solvency Capital Requirement.
-  notes: Corso in collaborazione con l’Università Cattolica del Sacro Cuore.
+  notes: In cooperation with Università Cattolica del Sacro Cuore.
 
 - id: UniRoma1
   university: Sapienza Università di Roma
@@ -1109,7 +1109,7 @@
   in_person: N
   online: Y
   syllabus: Mathematical foundations of Artificial Neural Networks and the Statistical Learning Theory. Deep Artificial Neural Networks and representation learning. Tuning and training; optimization techniques, backpropagation, and computational details. How to develop an Artificial Neural Network model using the R software. Pricing of Non-Life insurance products using Artificial Neural Networks and comparison with GLM-based techniques. Mortality forecasting with Artificial Neural Networks and implications for the longevity risk measurement.
-  notes: Corso in collaborazione con l’Università degli Studi di Trieste.
+  notes: In cooperation with Università degli Studi di Trieste.
 
 - id: UniRoma1
   university: Sapienza Università di Roma
@@ -1163,7 +1163,7 @@
   in_person: Y
   online: N
   syllabus: Brevi richiami di tecnica delle assicurazioni sociali. Criticità di un sistema PAYG; equità attuariale e sostenibilità. DB vs DC e NDC. Adeguatezza e solidarietà. Eterogeneità della mortalità. Meccanismi (automatici) di aggiustamento. Combinazione di prestazioni. Progetti di ricerca in corso. Conclusioni, possibili sviluppi, bibliografia
-  notes: Corso in collaborazione con l’Università degli Studi di Salerno.
+  notes: In cooperation with Università degli Studi di Salerno.
   
 - id: UniRoma2
   university: Università di Roma Tor Vergata

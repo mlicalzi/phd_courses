@@ -387,6 +387,47 @@
   online: N
   syllabus: https://drive.google.com/file/d/1dMnfn-MoOgDiWp0NSyPmy1KLcvICNLBe/view
 
+- id: UniMc
+  university: Università di Macerata
+  program: PhD in Quantitative Methods in Economics
+  program_url: https://www.unimc.it/it/dottorato-di-ricerca/corsi-di-dottorato/ciclo-xlii-aa-aa-2026-2029
+  title: Mathematical and Computational Methods for Economists
+  instructor:
+    - Mauro Maria Baldi
+  url: https://www.unimc.it/it/dottorato-di-ricerca/corsi-di-dottorato/ciclo-xlii-aa-aa-2026-2029/2026-brochure_qme_eng.pdf
+  hours: 10
+  period: "Nov."
+  intensive: Sí
+  in_person: sí
+  online: N
+  syllabus: Risoluzione di problemi matematico/economici con l'ausilio di MATLAB
+
+- id: UniMc
+  university: Università di Macerata
+  program: PhD in Quantitative Methods in Economics
+  program_url: https://www.unimc.it/it/dottorato-di-ricerca/corsi-di-dottorato/ciclo-xlii-aa-aa-2026-2029
+  title: Linear and Nonlinear Regression Models
+  instructor:
+    - Luisa Scaccia
+  url: https://www.unimc.it/it/dottorato-di-ricerca/corsi-di-dottorato/ciclo-xlii-aa-aa-2026-2029/2026-brochure_qme_eng.pdf
+  hours: 10
+  period: "Jan."
+  in_person: Sí
+  online: N
+
+- id: UniMc
+  university: Università di Macerata
+  program: PhD in Quantitative Methods in Economics
+  program_url: https://www.unimc.it/it/dottorato-di-ricerca/corsi-di-dottorato/ciclo-xlii-aa-aa-2026-2029
+  title: "Economic Growth: Models and Empirics"
+  instructor:
+    - Raffaella Coppier
+  url: https://www.unimc.it/it/dottorato-di-ricerca/corsi-di-dottorato/ciclo-xlii-aa-aa-2026-2029/2026-brochure_qme_eng.pdf
+  hours: 8
+  period: "Feb."
+  in_person: Y
+  online: N
+
 - id: UniMoRe
   university: Università di Modena e Reggio Emilia
   program: PhD in Labour, Development and Innovation
@@ -707,7 +748,7 @@
   in_person: Y
   online: N
   syllabus: Principi di business intelligence e caratteristiche dei processi decisionali. |
-     Modellazione di un problema e definizione delle variabili di decisione. Modelli di Programmazione Lineare e classi di problemi noti. Risoluzione per via grafica di modelli di PL a due variabili
+     Modellazione di un problema e definizione delle variabili di decisione. Modelli di Programmazione Lineare e classi di problemi noti. Risoluzione per via grafica di modelli di PL a due variabili.
 
 - id: UniSannio
   university: Università del Sannio

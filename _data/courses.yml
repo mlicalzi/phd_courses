@@ -694,6 +694,36 @@
      Higher order differential equations and systems of differential equations, stability and Routh's Theorem. |
      Difference equations and systems of difference equations, stability and Schur's Theorem.
 
+- id: UniSannio
+  university: Università del Sannio
+  program: Dottorato in Persona, Mercato, Istituzioni
+  program_url: https://www.unisannio.it/it/didattica/corsi-di-studio/dottorato-di-ricerca/dottorato-persona-mercato-istituzioni
+  title: Modelli di ottimizzazione per il supporto alle decisioni
+  instructor:
+    - Antonio Violi
+  url: https://unisannio.coursecatalogue.cineca.it/corsi/2026/10181/insegnamenti/2026/9198/2026/1?schemaid=2002 
+  hours: 6
+  period: "Nov.-Feb."
+  in_person: Y
+  online: N
+  syllabus: Principi di business intelligence e caratteristiche dei processi decisionali. |
+     Modellazione di un problema e definizione delle variabili di decisione. Modelli di Programmazione Lineare e classi di problemi noti. Risoluzione per via grafica di modelli di PL a due variabili
+
+- id: UniSannio
+  university: Università del Sannio
+  program: Dottorato in Persona, Mercato, Istituzioni
+  program_url: https://www.unisannio.it/it/didattica/corsi-di-studio/dottorato-di-ricerca/dottorato-persona-mercato-istituzioni
+  title: "Analisi multicriteriale: principi, metodologie e applicazioni"
+  instructor:
+    - Gabriella Marcarelli
+  url: https://unisannio.coursecatalogue.cineca.it/corsi/2026/10181?codicione=DOT13C4413  
+  hours: 6
+  period: "2027/28"
+  in_person: Y
+  syllabus: Il modulo si propone di fornire una conoscenza avanzata dei fondamenti teorici, metodologici e applicativi dell’Analisi Multicriteriale (Multi-Criteria Decision Analysis – MCDA). |
+    Il percorso formativo prevede l’analisi di casi di studio e applicazioni in contesti pubblici e organizzativi complessi, con riferimento alla valutazione dell’offerta economicamente più vantaggiosa nelle gare d’appalto pubblico. 
+    Le attività didattiche sono integrate dall’uso di software specialistici per l’implementazione di modelli multicriteriali.
+    
 - id: UniVe
   university: Università Ca' Foscari Venezia
   program: PhD in Economics

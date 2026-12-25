@@ -574,8 +574,8 @@
   notes: Course is shared with PhD in Quantum Artificial Intelligence
 
 - id: UniPd
-  university: Università i Padova
-  program: Dottorato in Scienze Matematiche – curriculum Matematica Computazionale
+  university: Università di Padova
+  program: Dottorato in Scienze Matematiche
   program_url: https://dottorato.math.unipd.it/prospective-students/info
   title: Volterra Equations and Their Markovian Lifts
   instructor:
@@ -752,6 +752,39 @@
      Higher order differential equations and systems of differential equations, stability and Routh's Theorem. |
      Difference equations and systems of difference equations, stability and Schur's Theorem.
 
+- id: UniSa
+  university: Università di Salerno
+  program: Dottorato in Economia e Politiche dei Mercati e delle Imprese
+  program_url: https://corsi.unisa.it/economia-e-politiche-dei-mercati-e-delle-imprese-88612
+  title: Mathematics for Economics
+  instructor:
+    - Maria Russolillo
+    - Giovanna Bimonte
+  url: https://docenti.unisa.it/005901/en/teaching?anno=2026&id=516468
+  hours: 10
+  period: "Feb.-Jun."
+  intensive: Y
+  in_person: Y
+  online: Y
+  syllabus: Il corso tratta l'algebra lineare, le funzioni di più variabili e l'ottimizzazione con più variabili e restrizioni. 
+ 
+- id: UniSa
+  university: Università di Salerno
+  program: Dottorato in Matematica
+  program_url: https://corsi.unisa.it/matematica-dottorato
+  title: Introduction to Game Theory
+  instructor:
+    - Giovanna Bimonte
+  url: https://docenti.unisa.it/021834/en/teaching?anno=2026&id=525484
+  hours: 10
+  period: "Mar.-Apr"
+  intensive: N
+  in_person: Y
+  online: Y
+  syllabus: The course provides an introduction to the main models and concepts of game theory, with particular emphasis on the mathematical foundations of strategic reasoning and interaction among rational agents. |
+    It develops the theory of Nash equilibrium, including the main equilibrium refinements and their properties of existence, uniqueness, and stability. Particular attention is devoted to the epistemic foundations of game theory, including common knowledge, beliefs, and rationality, as well as to correlated equilibrium and Bayesian equilibrium in games with incomplete information. |
+    The cooperative game theory component provides an introduction to the basic concepts of strategic cooperation and coalition formation among rational agents, ranging from characteristic-function models to settings with externalities across coalitions. 
+  
 - id: UniSannio
   university: Università del Sannio
   program: Dottorato in Persona, Mercato, Istituzioni

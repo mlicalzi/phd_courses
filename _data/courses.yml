@@ -840,23 +840,333 @@
   online: N
   
 - id: UniRoma1
-  university: Università Roma Sapienza
-  program: Dottorato in Modelli per l'Economia, il Territorio e la Finanza
-  program_url: https://phd.uniroma1.it/web/MODELLI-PER-L'ECONOMIA,-IL-TERRITORIO-E-LA-FINANZA_nD4045_IT.aspx
+  university: Sapienza Università di Roma
+  program: Doctoral School in Social Sciences and Economics
+  program_url: https://phd.uniroma1.it/web/SCUOLA-DI-DOTTORATO-IN-SCIENZE-SOCIALI-ED-ECONOMICHE_nD3759_IT.aspx
+  title: Curriculum in Finance and Institutions
+  instructor:
+    - Rita D’Ecclesia
+    - Roy Cerqueti
+    - Luisa De Vita
+  url: https://phd.uniroma1.it/web/Didattica-2026-27-Curriculum-1-Finance-Institutions_nK1654.aspx
+  hours: 200
+  period: "Nov.-Jun."
+  intensive: N
+  in_person: Y
+  online: N
+  syllabus: The Finance and Institutions curriculum specializes in financial economics, quantitative finance and market regulations. 
+
+- id: UniRoma1
+  university: Sapienza Università di Roma
+  program: Dottorato in Modelli per l’Economia, il Territorio e la Finanza
+  program_url: https://phd.uniroma1.it/web/MODELLI-PER-L%27ECONOMIA,-IL-TERRITORIO-E-LA-FINANZA_nD4045_EN.aspx
   title: Mathematical Finance
   instructor:
     - Claudia Ceci
-  url:
+  url: https://phd.uniroma1.it/web/OffertaFormativaProgrammataNew42.aspx?i=4045&l=EN
   hours: 18
   period: "Jan."
   intensive: Y
   in_person: Y
   online: Y
-  syllabus: Probability and continuous-time stochastic processes for mathematical models in finance.|
-    Stochastic calculus for diffusion and jump-diffusion processes, applications in finance.|
-    Hedging and pricing of derivatives.
+  syllabus: https://phd.uniroma1.it/web/offertaformativaerogataciclo.aspx?l=EN&c=42&i=4045
 
-- id: UniRoma2
+- id: UniRoma1
+  university: Sapienza Università di Roma
+  program: Dottorato in Modelli per l’Economia, il Territorio e la Finanza
+  program_url: https://phd.uniroma1.it/web/MODELLI-PER-L%27ECONOMIA,-IL-TERRITORIO-E-LA-FINANZA_nD4045_EN.aspx
+  title: Programming with Python
+  instructor:
+    - Alberto Arcagni
+    - Claudia Ceci
+  url: https://phd.uniroma1.it/web/OffertaFormativaProgrammataNew42.aspx?i=4045&l=EN
+  hours: 18
+  period: "Nov."
+  intensive: Y
+  in_person: Y
+  online: Y
+  syllabus: https://phd.uniroma1.it/web/offertaformativaerogataciclo.aspx?l=EN&c=42&i=4045
+
+- id: UniRoma1
+  university: Sapienza Università di Roma
+  program: Dottorato in Modelli per l’Economia, il Territorio e la Finanza
+  program_url: https://phd.uniroma1.it/web/MODELLI-PER-L%27ECONOMIA,-IL-TERRITORIO-E-LA-FINANZA_nD4045_EN.aspx
+  title: Computational Tools for Finance with Python
+  instructor:
+    - Antonio Martire
+    - Claudia Ceci
+   url: https://phd.uniroma1.it/web/OffertaFormativaProgrammataNew42.aspx?i=4045&l=EN
+  hours: 15
+  period: "Mar."
+  intensive: N
+  in_person: Y
+  online: Y
+  syllabus: https://phd.uniroma1.it/web/offertaformativaerogataciclo.aspx?l=EN&c=42&i=4045
+
+- id: UniRoma1
+  university: Sapienza Università di Roma
+  program: Dottorato in Modelli per l’Economia, il Territorio e la Finanza
+  program_url: https://phd.uniroma1.it/web/MODELLI-PER-L%27ECONOMIA,-IL-TERRITORIO-E-LA-FINANZA_nD4045_EN.aspx
+  title: Networks, Complex Networks, and Decision Problems on Networks
+  instructor:
+    - Federica Ricca
+    - Claudia Ceci
+  url: https://phd.uniroma1.it/web/OffertaFormativaProgrammataNew42.aspx?i=4045&l=EN
+  hours: 12
+  period: "Feb."
+  intensive: Y
+  in_person: Y
+  online: N
+   syllabus: https://phd.uniroma1.it/web/offertaformativaerogataciclo.aspx?l=EN&c=42&i=4045
+
+- id: UniRoma1
+  university: Sapienza Università di Roma
+  program: Scuola di dottorato in Scienze Statistiche (Scienze Attuariali)
+  program_url: https://phd.uniroma1.it/web/SCHOOL-OF-STATISTICAL-SCIENCES_nD3544_EN.aspx
+  title: Scrivere e pubblicare un articolo scientifico + laboratorio
+  instructor:
+    - Susanna Levantesi
+  url: https://phd.uniroma1.it/web/offertaformativaerogataciclo.aspx?l=EN&c=41&i=3544
+  hours: 6
+  period: "Nov."
+  intensive: N
+  in_person: Y
+  online: N
+  syllabus: Condizioni per pubblicare un articolo scientifico. La struttura di un articolo scientifico. La sottomissione di un articolo scientifico. La revisione di un articolo scientifico. Altri elementi utili prima e dopo la pubblicazione dell'articolo .
+
+- id: UniRoma1
+  university: Sapienza Università di Roma
+  program: Scuola di dottorato in Scienze Statistiche (Scienze Attuariali)
+  program_url: https://phd.uniroma1.it/web/SCUOLA-DI-SCIENZE-STATISTICHE_nD3544.aspx
+  title: Mathematical Optimization
+  instructor:
+    - Lavinia Amorosi
+  url: https://phd.uniroma1.it/web/offertaformativaerogataciclo.aspx?l=EN&c=41&i=3544
+  hours: 12
+  period: "Dec."
+  intensive: Y
+  in_person: Y
+  online: N
+  syllabus: Introduzione all’Ottimizzazione. Programmazione Matematica. Cenni agli algoritmi risolutivi e relativa complessità computazionale. Applicazioni a problemi statistici.
+  
+- id: UniRoma1
+  university: Sapienza Università di Roma
+  program: Scuola di dottorato in Scienze Statistiche (Scienze Attuariali)
+  program_url: https://phd.uniroma1.it/web/SCUOLA-DI-SCIENZE-STATISTICHE_nD3544.aspx
+  title: La metodologia Monte Carlo per la valutazione di contratti finanziari e assicurativi
+  instructor:
+    - Luca Passalacqua
+  url: https://phd.uniroma1.it/web/offertaformativaerogataciclo.aspx?l=EN&c=41&i=3544
+  hours: 24
+  period: "Jan."
+  intensive: Y
+  in_person: Y
+  online: N
+  syllabus: Il Metodo Monte Carlo. 1.1 Integrazione numerica. Quadrature di Newton e quadrature di Gauss. Polinomi ortogonali. 1.2 I principi del metodo Monte Carlo. 1.3 Numero di simulazioni e precisione numerica, distorsione, efficienza, ottimalità. 1.4 Generatori di numeri aleatori uniformi. Problematiche. Qualità dei generatori. 1.5 Generazione di numeri aleatori secondo distribuzioni prefissate. Casi di riferimento. 1.6 La simulazione di processi stocastici “in avanti” e “all’indietro”. Lo schema di Eulero. 1.7 Moti browniani multivariati e decomposizione di Cholesky. |
+    2 – Applicazione ad alcuni modelli di riferimento . 2.1 la simulazione per il modello di Black e Scholes. 2.2 la simulazione per i modelli di tipo “jump-diffusion” di Merton e Kou. 2.3 la simulazione per il modello di Cox, Ingersoll e Ross. 2.4 la simulazione per il modello di Heston. 2.5 la simulazione per modelli di tipo frequency-severity. |
+    3 – Precisione e tempo di calcolo. 3.1 Il metodo delle variabili antitetiche. 3.2 Il metodo della variabile di controllo. Il caso delle opzioni asiatiche. 3.3 Campionamento per importanza. La tecnica dell’exponential twisting. 3.4 Il Monte Carlo in ambito di calcolo parallelo. |
+    4 – Least Squares Monte Carlo. 4.1 La valutazione di opzioni americane. Il metodo di Longstaff e Schwartz 4.2 La valutazione del Solvency Capital Requirement. Monte Carlo annidato e metodo Least Squares Monte Carlo.
+
+- id: UniRoma1
+  university: Sapienza Università di Roma
+  program: Scuola di dottorato in Scienze Statistiche (Scienze Attuariali)
+  program_url: https://phd.uniroma1.it/web/SCUOLA-DI-SCIENZE-STATISTICHE_nD3544.aspx
+  title: Complex networks
+  instructor:
+    - Giulia Rotundo
+  url: https://phd.uniroma1.it/web/offertaformativaerogataciclo.aspx?l=EN&c=41&i=3544
+  hours: 18
+  period: "Feb."
+  intensive: Y
+  in_person: Y
+  online: N
+  syllabus: Introduction to complex networks; historical traits, definition of graphs/networks, targeted problems, most used centrality measures. Review of software packages and repositories. |
+    Network topology. Most used network models; Erdos-Renyi, Wats-Strogatz, Barabasi-Albert, rich club, onion, core-pheriphery, bipartite networks. Showcases from published papers suitable for project works. |
+    Assortativity; design of networks, the role of assortativity in resilience under random and targeted attacks and in the spread of contagions. |
+    Motives, clusters, communities. Algorithms and softwares. Literature results.
+
+- id: UniRoma1
+  university: Sapienza Università di Roma
+  program: Scuola di dottorato in Scienze Statistiche (Scienze Attuariali)
+  program_url: https://phd.uniroma1.it/web/SCUOLA-DI-SCIENZE-STATISTICHE_nD3544.aspx
+  title: Modellizzazione e ottimizzazione di problemi di decisione con applicazioni in ambito finanziario e assicurativo
+  instructor:
+    - Federica Ricca
+  url: https://phd.uniroma1.it/web/offertaformativaerogataciclo.aspx?l=EN&c=41&i=3544
+  hours: 12
+  period: "Mar."
+  intensive: Y
+  in_person: Y
+  online: N
+  syllabus: 
+    Programmazione Lineare per problemi di ‘Fund Allocation’, Asset Liability Management (ALM), Cash-flow Matching e Dedicated Portfolio. |
+    Programmazione Lineare a variabili Intere e Miste per problemi di Capital Budgeting e di Project Financing. |
+    Programmazione Lineare e Programmazione Quadratica per problemi di Scelta di Portafoglio. |
+    Ottimizzazione su Reti, Modello di Flusso a Costo Minimo e Modelli di Flusso Generalizzato, per formulazione su reti di Problemi ALM. |
+    Analisi e ottimizzazione di Reti complesse – Problemi della ricerca della massima clique e di partizione in clique di un grafo finanziario – Diversificazione di portafoglio basata sull’assortatività del grafo di mercato – Modelli su reti per problemi in ambito assicurativo. |
+    Laboratorio (Applicazioni con Excel). Il risolutore di Excel – Introduzione all’uso del risolutore di Excel – Risoluzione di Modelli di Programmazione Matematica e di ottimizzazione su reti con il Risolutore di Excel – Applicazioni finanziarie e assicurative.
+
+- id: UniRoma1
+  university: Sapienza Università di Roma
+  program: Scuola di dottorato in Scienze Statistiche (Scienze Attuariali)
+  program_url: https://phd.uniroma1.it/web/SCUOLA-DI-SCIENZE-STATISTICHE_nD3544.aspx
+  title: "Modelli per la personalizzazione del premio: un confronto tra Generalized Linear Models e Quantile Regression"
+  instructor:
+    - Fabio Baione
+    - Davide Biancalana
+  url: https://phd.uniroma1.it/web/offertaformativaerogataciclo.aspx?l=EN&c=41&i=3544
+  hours: 18
+  period: "Apr."
+  intensive: Y
+  in_person: Y
+  online: N
+  syllabus: Modelli lineari generalizzati (GLM): famiglia esponenziale; test d'ipotesi per la significatività dei parametri; stepwise regression; GLM Poisson e Gamma. |
+    Applicazione pratica dei GLM nella tariffazione: richiami di cluster analysis; il raggruppamento territoriale; misure di dipendenza; esempio numerico. |
+    Il principio del quantile e il pricing tramite Quantile Regression: principali proprietà; stima dei parametri; inferenza; il modello two-stage quantile regression (TSQR) per la tariffazione. |
+    Applicazioni del pricing basato sui quantili: breve introduzione alla parametric quantile regression (PQR); applicazioni su dataset reali; review della letteratura attuariale.
+
+- id: UniRoma1
+  university: Sapienza Università di Roma
+  program: Scuola di dottorato in Scienze Statistiche (Scienze Attuariali)
+  program_url: https://phd.uniroma1.it/web/SCUOLA-DI-SCIENZE-STATISTICHE_nD3544.aspx
+  title: Claim Reserving Modelling and Capital Requirement for Reserve Risk
+  instructor:
+    - Gian Paolo Clemente
+    - Francesco Della Corte
+    - Gabriele Pittarello
+  url: https://phd.uniroma1.it/web/offertaformativaerogataciclo.aspx?l=EN&c=41&i=3544
+  hours: 18
+  period: "Apr.-Jun."
+  intensive: N
+  in_person: N
+  online: Y
+  syllabus: 
+    Metodi deterministici per la riservazione; Valutazione market consistent delle passività; valutazione stocastica; approccio a totale run-off; Mack Model e Bootstrap; Framework one-year; Merz Wuthrich formula e Re-Reserving; SCR per reserve risk; Partial Internal Model vs Standard Formula (USP/MW); riservazione individuale
+  notes: Corso in collaborazione con l’Università Cattolica del Sacro Cuore.
+
+- id: UniRoma1
+  university: Sapienza Università di Roma
+  program: Scuola di dottorato in Scienze Statistiche (Scienze Attuariali)
+  program_url: https://phd.uniroma1.it/web/SCUOLA-DI-SCIENZE-STATISTICHE_nD3544.aspx
+  title: "Default Probabilities: Inference and Modeling"
+  instructor:
+    - Jacopo Giacomelli
+  url: https://phd.uniroma1.it/web/offertaformativaerogataciclo.aspx?l=EN&c=41&i=3544
+  hours: 12
+  period: "Jun."
+  intensive: Y
+  in_person: Y
+  online: N
+  syllabus: 
+    La transizione verso uno stato assorbente e la probabilità di accadimento ad essa associata sono concetti basilari in vari ambiti applicativi, sia per le scienze attuariali che per la matematica finanziaria. Il corso parte dalla costruzione delle proprietà fondamentali, derivabili dalle definizioni, per poi specializzarsi alle applicazioni delle stesse per la stima della probabilità di default, sia in ambito finanziario che attuariale. |
+    Per la parte finanziaria, viene introdotta la stima delle pseudo-probabilità di default dai prezzi di contratti elementari (ZCB, CB, CDS). Per la parte attuariale, viene costruito lo stimatore della probabilità di insolvenza dai dati storici riferiti ad una popolazione omogenea, in presenza di asimmetrie informative via via crescenti. Nella seconda parte del corso si affronta la versione multivariata dello stesso problema di inferenza. Per risolvere il problema, dopo una panoramica sugli approcci classici che la letteratura offre per il trattamento di un portafoglio di debitori rischiosi, viene analizzato ed esteso un modello classico della letteratura attuariale sul rischio di credito.
+  notes: Corso in collaborazione con SACE Group.
+
+- id: UniRoma1
+  university: Sapienza Università di Roma
+  program: Scuola di dottorato in Scienze Statistiche (Scienze Attuariali)
+  program_url: https://phd.uniroma1.it/web/SCUOLA-DI-SCIENZE-STATISTICHE_nD3544.aspx
+  title: Climate Change Risk Management in Finance and Insurance
+  instructor:
+    - Valeria D’Amato
+    - Maria Carannante
+  url: https://phd.uniroma1.it/web/offertaformativaerogataciclo.aspx?l=EN&c=41&i=3544
+  hours: 18
+  period: "Jul."
+  intensive: Y
+  in_person: Y
+  online: N
+  syllabus: Transition and physical risks. The evolving regulatory landscape for climate change risk assessment. Design and utilisation of company-specific business use cases to frame climate change risk assessment exercises. Data and tools for climate change risk assessment. Main climate-risk based metrics; Climate VaR, Climate-based volatility estimation and others.
+
+- id: UniRoma1
+  university: Sapienza Università di Roma
+  program: Scuola di dottorato in Scienze Statistiche (Scienze Attuariali)
+  program_url: https://phd.uniroma1.it/web/SCUOLA-DI-SCIENZE-STATISTICHE_nD3544.aspx
+  title: Market Consistent Actuarial Valuation e Demographic Risk nel framework di Solvency II
+  instructor:
+    - Francesco Della Corte
+  url: https://phd.uniroma1.it/web/offertaformativaerogataciclo.aspx?l=EN&c=41&i=3544
+  hours: 12
+  period: "Sep."
+  intensive: Y
+  in_person: N
+  online: Y
+  syllabus: 
+    Quantificazione di attività e passività nel contesto del framework market-consistent previsto dalla normativa Solvency II. Passività hedgeable e non-hedgeable. Applicazione della metodologia di Market-Consistent Actuarial Valuation per la quantificazione del rischio demografico, mediante utilizzo di modelli parziali interni (Partial Internal Models). Quantificazione del Solvency Capital Requirement.
+  notes: Corso in collaborazione con l’Università Cattolica del Sacro Cuore.
+
+- id: UniRoma1
+  university: Sapienza Università di Roma
+  program: Scuola di dottorato in Scienze Statistiche (Scienze Attuariali)
+  program_url: https://phd.uniroma1.it/web/SCUOLA-DI-SCIENZE-STATISTICHE_nD3544.aspx
+  title: "Artificial Neural Networks in Actuarial Science: Theoretical Framework and Applications to Life and Non-Life Insurance Modeling"
+  instructor:
+    - Mario Marino
+  url: https://phd.uniroma1.it/web/offertaformativaerogataciclo.aspx?l=EN&c=41&i=3544
+  hours: 12
+  period: "Oct."
+  intensive: Y
+  in_person: N
+  online: sì
+  syllabus: Mathematical foundations of Artificial Neural Networks and the Statistical Learning Theory. Deep Artificial Neural Networks and representation learning. Tuning and training; optimization techniques, backpropagation, and computational details. How to develop an Artificial Neural Network model using the R software. Pricing of Non-Life insurance products using Artificial Neural Networks and comparison with GLM-based techniques.
+Mortality forecasting with Artificial Neural Networks and implications for the longevity risk measurement.
+  notes: Corso in collaborazione con l’Università degli Studi di Trieste.
+
+- id: UniRoma1
+  university: Sapienza Università di Roma
+  program: Scuola di dottorato in Scienze Statistiche (Scienze Attuariali)
+  program_url: https://phd.uniroma1.it/web/SCUOLA-DI-SCIENZE-STATISTICHE_nD3544.aspx
+  title: Misurazione e gestione del rischio di longevità
+  instructor:
+    - Susanna Levantesi
+  url: https://phd.uniroma1.it/web/offertaformativaerogataciclo.aspx?l=EN&c=41&i=3544
+  hours: 18
+  period: "Nov."
+  intensive: Y
+  in_person: Y
+  online: N
+  syllabus: 
+    I. Comprendere le dinamiche della mortalità. Fonti di rischio. Definizione di rischio di longevità. |
+    II. Misurazione del rischio di longevità: fonti di dati, età, effetti di periodo e di coorte, backtesting, proiezione della mortalità, criteri quantitativi e qualitativi per la valutazione dei modelli di mortalità. Applicazioni numeriche con R. |
+    III. Gestione del rischio di longevità: soluzioni di de-risking, riassicurazione e mercati dei capitali. Indici di longevità. Rischio di base. Aspetti commerciali della riassicurazione e della copertura del rischio di longevità.
+
+- id: UniRoma1
+  university: Sapienza Università di Roma
+  program: Scuola di dottorato in Scienze Statistiche (Scienze Attuariali)
+  program_url: https://phd.uniroma1.it/web/SCUOLA-DI-SCIENZE-STATISTICHE_nD3544.aspx
+  title: Introduzione alle Copule e alla Pair Copula Construction
+  instructor:
+    - Fabio Baione
+    - Manfred Marvin Marchione
+  url: https://phd.uniroma1.it/web/offertaformativaerogataciclo.aspx?l=EN&c=41&i=3544
+  hours: 8
+  period: "Feb."
+  intensive: Y
+  in_person: Y
+  online: N
+  syllabus: Dalle distribuzioni multivariate alle copule; definizione e proprietà, Teorema di Sklar e Confini di Fréchet-Hoeffding. |
+    II. Misure di dipendenza, Tau di Kendall, Rho di Spearman e relative relazioni, Dipendenza di coda. |
+    III. Alcuni esempi di copule: Copule Archimedee, Copula di Frank, Copula di Clayton, Copula di Gumbel, Copule ellittiche, Copula Gaussiana e t. Il caso delle copule bivariate e la lor visualizzazione e stima. Un metodo generale per la costruzione di copule. Simulazione Monte Carlo da copule. |
+    IV. Introduzione alla Pair Copula Construction: Decomposizione di una Copula in Pair-Copulas: Le regular vine, le Drawable D-vine e le Canonical C-vine , rappresentazione dei grafi e delle R-vine con VineMatrices regolari. |
+    V. Cenni alle dipendenze non monotone; costruzione di copule per dipendenze non monotone, stima dei parametri e selezione del modello.
+
+- id: UniRoma1
+  university: Sapienza Università di Roma
+  program: Scuola di dottorato in Scienze Statistiche (Scienze Attuariali)
+  program_url: https://phd.uniroma1.it/web/SCUOLA-DI-SCIENZE-STATISTICHE_nD3544.aspx
+  title: "Sistemi pensionistici NDC: punti di forza e di debolezza. Possibili aggiustamenti ed integrazioni."
+  instructor:
+    - Massimiliano Menzietti
+  url: https://phd.uniroma1.it/web/offertaformativaerogataciclo.aspx?l=EN&c=41&i=3544
+  hours: 12
+  period: "Mar."
+  intensive: Y
+  in_person: Y
+  online: N
+  syllabus: Brevi richiami di tecnica delle assicurazioni sociali. Criticità di un sistema PAYG; equità attuariale e sostenibilità. DB vs DC e NDC. Adeguatezza e solidarietà. Eterogeneità della mortalità. Meccanismi (automatici) di aggiustamento. Combinazione di prestazioni. Progetti di ricerca in corso. Conclusioni, possibili sviluppi, bibliografia
+  notes: Corso in collaborazione con l’Università degli Studi di Salerno.
+  
+  - id: UniRoma2
   university: Università di Roma Tor Vergata
   program: PhD in Economics and Finance
   program_url: https://economia.uniroma2.it/phd/ef/

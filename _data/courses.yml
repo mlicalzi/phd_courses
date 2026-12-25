@@ -447,6 +447,191 @@
   online: N
   syllabus: https://www.phdlavorosviluppoinnovazione.unimore.it/wp-content/uploads/2026/12/DEF_Programma-formativo_26.27.pdf
 
+- id: UniNa
+  university: Università Napoli Federico II
+  program: Dottorato in Economia
+  program_url: https://nse-unina.it/npde1-program
+  title: "Mathematics 1: Real Analysis and Linear Algebra"
+  instructor:
+    - Francesco Caruso
+    - Maria Carmela Ceparano
+  url: https://nse-unina.it/program-structure
+  hours: 36
+  period: "Sep–Oct."
+  intensive: N
+  in_person: Y
+  online: N
+  syllabus: Preliminaries of Real Analysis. Linear Algebra. Metric Spaces.
+
+- id: UniNa
+  university: Università Napoli Federico II
+  program: Dottorato in Economia
+  program_url: https://nse-unina.it/npde1-program
+  title: "Mathematics 2: Probability Theory"
+  instructor:
+    - Matteo Bizzarri
+  url: https://nse-unina.it/program-structure
+  hours: 36
+  period: "Sep.–Oct."
+  intensive: N
+  in_person: Y
+  online: N
+  syllabus: Sample Spaces, σ-Algebras, and Probability Measures. Random Variables and Distributions. Independence. Integration, Mathematical Expectation. Conditional Expectation and Prediction. Introduction to Stochastic Processes. Convergence of Random Variables. Laws of Large Numbers and Central Limit Theorems.
+
+- id: UniNa
+  university: Università Napoli Federico II
+  program: Dottorato in Economia
+  program_url: https://nse-unina.it/npde1-program
+  title: "Microeconomics 1: Consumption, Production and Uncertainty"
+  instructor:
+    - Elia Sartori
+  url: https://nse-unina.it/program-structure
+  hours: 22.5
+  period: "Nov.–Dec."
+  intensive: N
+  in_person: Y
+  online: N
+  syllabus: Preference, Choice and Utility. Demand Theory. Theory of the Firm. Choice Under Uncertainty.
+  
+- id: UniNa
+  university: Università Napoli Federico II
+  program: Dottorato in Economia
+  program_url: https://nse-unina.it/npde1-program
+  title: "Microeconomics 2: Game Theory and Applications"
+  instructor:
+    - Pietro Dall’Ara
+  url: https://nse-unina.it/program-structure
+  hours: 22.5
+  period: "Jan.–Feb."
+  intensive: N
+  in_person: Y
+  online: N
+  syllabus: Rationalizability and Iterated Dominance. Nash Equilibrium. Introduction to learning and evolution in games, self-confirming equilibrium. Static Games of Incomplete Information (Bayesian Games) and Bayes-Nash Equilibrium. Dynamic games of incomplete information and Signaling games. Introduction to Mechanism Design and Auctions.
+
+- id: UniNa
+  university: Università Napoli Federico II
+  program: Dottorato in Economia
+  program_url: https://nse-unina.it/npde1-program
+  title: "Microeconomics 3: General Equilibrium and Externalities"
+  instructor:
+    - Antonio Bennardo
+    - Luigi Balletta
+  url: https://nse-unina.it/program-structure
+  hours: 22.5
+  period: "Mar.-Apr."
+  intensive: N
+  in_person: Y
+  online: N
+  syllabus: Introductory General Equilibrium concepts in two-types, two-goods exchange and production economies. Welfare theorems and Utilitarian Social Welfare function. Walrasian equilibrium. Existence. Contingent goods, individual and aggregate uncertainty, and Arrow securities. Arrow-Radner competitive equilibrium. General financial structures, market completeness and basic arbitrage implications. Classical consumption and production externalities. Bilateral externalities and Pigouvian taxation with quasi-linear preferences.Depletable and non-depletable externalities, public goods and efficiency conditions with non-rival consumption. Competitive equilibrium with missing markets and competitive equilibrium with markets for rights. The Coase Theorem and classical some classical bargaining models. Transaction costs, participation externalities and the Coase theorem. Asymmetric information, externalities and optimal mechanisms.
+
+- id: UniNa
+  university: Università Napoli Federico II
+  program: Dottorato in Economia
+  program_url: https://nse-unina.it/npde1-program
+  title: "Microeconomics 4: Information Economics"
+  instructor:
+    - Antonio Rosato
+  url: https://nse-unina.it/program-structure
+  hours: 22.5
+  period: "Apr.-May"
+  intensive: N
+  in_person: Y
+  online: N
+  syllabus: Screening.Envelope Theorem for arbitrary choice sets (Milgrom-Segal), Revelation Principle, characterization of IC, pricing an indivisible good, nonlinear pricing, Taxation Principle, ironing. |
+    Mechanism design. Characterization of BIC, optimal auction, Bulow-Klemperer Theorem, Hartline-Roughgarden (2009), VCG and AGV mechanisms, Myerson-Satterthwaite Theorem, double auctions, Crémer-McLean full-surplus-extraction theorem, introduction to belief-determine-preferences conditions (Heifetz-Neeman 2006), introduction to dominant-strategy mechanism design. |
+    Models of communication. Cheap talk, Blackwell's theorem, Bayesian persuasion, cheap talk with transparent motives.
+
+- id: UniNa
+  university: Università Napoli Federico II
+  program: Dottorato in Economia
+  program_url: https://nse-unina.it/npde1-program
+  title: "Statistics: Inference and Hypothesis Testing"
+  instructor:
+    - Marco Stenborg Petterson
+  url: https://nse-unina.it/program-structure
+  hours: 22.5
+  period: "Nov.-Dec."
+  intensive: N
+  in_person: Y
+  online: N
+  syllabus: Distributions. Sampling. Hypothesis testing and confidence Intervals. GMM. Extremum Estimators (Maximum Likelihood and GMM). Bayesian Methods.
+
+- id: UniNa
+  university: Università Napoli Federico II
+  program: Dottorato in Economia
+  program_url: https://nse-unina.it/npde1-program
+  title: "Data and Coding Lab: Coding with Stata, Python and MATLAB, Machine Learning Methods"
+  instructor:
+    - Luca Coraggio
+  url: https://nse-unina.it/program-structure
+  hours: 22.5
+  period: "Nov.-Dec."
+  intensive: N
+  in_person: Y
+  online: N
+  syllabus: Introduction and Git. Review of R syntax. Unsupervised learning. Review of Python syntax. Supervised Learning. STATA software. Web Scraping. Text Analysis. Model Selection.
+
+- id: UniNa
+  university: Università Napoli Federico II
+  program: Dottorato in Economia
+  program_url: https://nse-unina.it/npde1-program
+  title: "Econometrics 1: Recap of Basics and Panel Data Methods"
+  instructor:
+    - Annalisa Scognamiglio
+    - Lorenzo Pandolfi
+  url: https://nse-unina.it/program-structure
+  hours: 22.5
+  period: "Jan-Feb."
+  intensive: N
+  in_person: Y
+  online: N
+  syllabus: Potential Outcomes Causal Model. Probability and Regression Review. DAG and Conditional Independence. Regression and Matching. Instrumental Variables. Panel Data. Diff-in-Diff. Synthetic Control. Regression Discontinuity Design.
+ 
+- id: UniNa
+  university: Università Napoli Federico II
+  program: Dottorato in Economia
+  program_url: https://nse-unina.it/npde1-program
+  title: "Econometrics 2: Labour Economics"
+  instructor:
+    - Monica Langella
+  url: https://nse-unina.it/program-structure
+  hours: 22.5
+  period: "Apr.-May"
+  intensive: N
+  in_person: Y
+  online: N
+  syllabus: Labour Markets – the Classics. Labour Markets – Friction and Remedials. Human Capital & Discrimination. The Geography and Functioning of Labour Markets.
+
+- id: UniNa
+  university: Università Napoli Federico II
+  program: Dottorato in Economia
+  program_url: https://nse-unina.it/npde1-program
+  title: "Econometrics 3: Empirical Analysis"
+  instructor:
+    - Antonio Acconcia
+  url: https://nse-unina.it/program-structure
+  hours: 22.5
+  period: "Apr.-May"
+  intensive: N
+  in_person: Y
+  online: N
+  syllabus: Mechanics of OLS and IV Estimates. Strict exogeneity. MA, AR, VAR. Stationarity and Weak Dependence. IRF and Inference. Identification. Local effects of an economy-wide shock. Aggregate multiplier with military news. Local multiplier with quasi-random governance shocks. Narrative record of tax changes.
+
+- id: UniNa
+  university: Università Napoli Federico II
+  program: Dottorato in Economia
+  program_url: https://nse-unina.it/npde1-program
+  title: "Macroeconomics: Economic Growth and Macro-Labor"
+  instructor:
+    - Riccardo Silvestrini
+  url: https://nse-unina.it/program-structure
+  hours: 45
+  period: "Jan.-Apr."
+  intensive: N
+  in_person: Y
+  online: N
+  syllabus: The Solow Growth Model. Dynamic Optimization in Discrete Time. Dynamic Optimization in Continuous Time. Endogenous Growth Models. Overlapping Generations. Foundations of Macro-Labor.
+  
 - id: UnInsubria
   university: Università dell’Insubria
   program: PhD in Methods and Models for Economic Decisions

@@ -895,7 +895,7 @@
   instructor:
     - Antonio Martire
     - Claudia Ceci
-   url: https://phd.uniroma1.it/web/OffertaFormativaProgrammataNew42.aspx?i=4045&l=EN
+  url: https://phd.uniroma1.it/web/OffertaFormativaProgrammataNew42.aspx?i=4045&l=EN
   hours: 15
   period: "Mar."
   intensive: N
@@ -917,7 +917,7 @@
   intensive: Y
   in_person: Y
   online: N
-   syllabus: https://phd.uniroma1.it/web/offertaformativaerogataciclo.aspx?l=EN&c=42&i=4045
+  syllabus: https://phd.uniroma1.it/web/offertaformativaerogataciclo.aspx?l=EN&c=42&i=4045
 
 - id: UniRoma1
   university: Sapienza Università di Roma
@@ -1020,10 +1020,10 @@
   intensive: Y
   in_person: Y
   online: N
-  syllabus: Modelli lineari generalizzati (GLM): famiglia esponenziale; test d'ipotesi per la significatività dei parametri; stepwise regression; GLM Poisson e Gamma. |
-    Applicazione pratica dei GLM nella tariffazione: richiami di cluster analysis; il raggruppamento territoriale; misure di dipendenza; esempio numerico. |
-    Il principio del quantile e il pricing tramite Quantile Regression: principali proprietà; stima dei parametri; inferenza; il modello two-stage quantile regression (TSQR) per la tariffazione. |
-    Applicazioni del pricing basato sui quantili: breve introduzione alla parametric quantile regression (PQR); applicazioni su dataset reali; review della letteratura attuariale.
+  syllabus: Modelli lineari generalizzati (GLM); famiglia esponenziale; test d'ipotesi per la significatività dei parametri; stepwise regression; GLM Poisson e Gamma. |
+    Applicazione pratica dei GLM nella tariffazione; richiami di cluster analysis; il raggruppamento territoriale; misure di dipendenza; esempio numerico. |
+    Il principio del quantile e il pricing tramite Quantile Regression; principali proprietà; stima dei parametri; inferenza; il modello two-stage quantile regression (TSQR) per la tariffazione. |
+    Applicazioni del pricing basato sui quantili; breve introduzione alla parametric quantile regression (PQR); applicazioni su dataset reali; review della letteratura attuariale.
 
 - id: UniRoma1
   university: Sapienza Università di Roma
@@ -1107,9 +1107,8 @@
   period: "Oct."
   intensive: Y
   in_person: N
-  online: sì
-  syllabus: Mathematical foundations of Artificial Neural Networks and the Statistical Learning Theory. Deep Artificial Neural Networks and representation learning. Tuning and training; optimization techniques, backpropagation, and computational details. How to develop an Artificial Neural Network model using the R software. Pricing of Non-Life insurance products using Artificial Neural Networks and comparison with GLM-based techniques.
-Mortality forecasting with Artificial Neural Networks and implications for the longevity risk measurement.
+  online: Y
+  syllabus: Mathematical foundations of Artificial Neural Networks and the Statistical Learning Theory. Deep Artificial Neural Networks and representation learning. Tuning and training; optimization techniques, backpropagation, and computational details. How to develop an Artificial Neural Network model using the R software. Pricing of Non-Life insurance products using Artificial Neural Networks and comparison with GLM-based techniques. Mortality forecasting with Artificial Neural Networks and implications for the longevity risk measurement.
   notes: Corso in collaborazione con l’Università degli Studi di Trieste.
 
 - id: UniRoma1
@@ -1126,9 +1125,9 @@ Mortality forecasting with Artificial Neural Networks and implications for the l
   in_person: Y
   online: N
   syllabus: 
-    I. Comprendere le dinamiche della mortalità. Fonti di rischio. Definizione di rischio di longevità. |
-    II. Misurazione del rischio di longevità: fonti di dati, età, effetti di periodo e di coorte, backtesting, proiezione della mortalità, criteri quantitativi e qualitativi per la valutazione dei modelli di mortalità. Applicazioni numeriche con R. |
-    III. Gestione del rischio di longevità: soluzioni di de-risking, riassicurazione e mercati dei capitali. Indici di longevità. Rischio di base. Aspetti commerciali della riassicurazione e della copertura del rischio di longevità.
+    Comprendere le dinamiche della mortalità. Fonti di rischio. Definizione di rischio di longevità. |
+    Misurazione del rischio di longevità; fonti di dati, età, effetti di periodo e di coorte, backtesting, proiezione della mortalità, criteri quantitativi e qualitativi per la valutazione dei modelli di mortalità. Applicazioni numeriche con R. |
+    Gestione del rischio di longevità; soluzioni di de-risking, riassicurazione e mercati dei capitali. Indici di longevità. Rischio di base. Aspetti commerciali della riassicurazione e della copertura del rischio di longevità.
 
 - id: UniRoma1
   university: Sapienza Università di Roma
@@ -1145,16 +1144,16 @@ Mortality forecasting with Artificial Neural Networks and implications for the l
   in_person: Y
   online: N
   syllabus: Dalle distribuzioni multivariate alle copule; definizione e proprietà, Teorema di Sklar e Confini di Fréchet-Hoeffding. |
-    II. Misure di dipendenza, Tau di Kendall, Rho di Spearman e relative relazioni, Dipendenza di coda. |
-    III. Alcuni esempi di copule: Copule Archimedee, Copula di Frank, Copula di Clayton, Copula di Gumbel, Copule ellittiche, Copula Gaussiana e t. Il caso delle copule bivariate e la lor visualizzazione e stima. Un metodo generale per la costruzione di copule. Simulazione Monte Carlo da copule. |
-    IV. Introduzione alla Pair Copula Construction: Decomposizione di una Copula in Pair-Copulas: Le regular vine, le Drawable D-vine e le Canonical C-vine , rappresentazione dei grafi e delle R-vine con VineMatrices regolari. |
-    V. Cenni alle dipendenze non monotone; costruzione di copule per dipendenze non monotone, stima dei parametri e selezione del modello.
+    Misure di dipendenza, Tau di Kendall, Rho di Spearman e relative relazioni, Dipendenza di coda. |
+    Alcuni esempi di copule; Copule Archimedee, Copula di Frank, Copula di Clayton, Copula di Gumbel, Copule ellittiche, Copula Gaussiana e t. Il caso delle copule bivariate e la lor visualizzazione e stima. Un metodo generale per la costruzione di copule. Simulazione Monte Carlo da copule. |
+    Introduzione alla Pair Copula Construction; Decomposizione di una Copula in Pair-Copulas; regular vine, Drawable D-vine e Canonical C-vine , rappresentazione dei grafi e delle R-vine con VineMatrices regolari. |
+    Cenni alle dipendenze non monotone; costruzione di copule per dipendenze non monotone, stima dei parametri e selezione del modello.
 
 - id: UniRoma1
   university: Sapienza Università di Roma
   program: Scuola di dottorato in Scienze Statistiche (Scienze Attuariali)
   program_url: https://phd.uniroma1.it/web/SCUOLA-DI-SCIENZE-STATISTICHE_nD3544.aspx
-  title: "Sistemi pensionistici NDC: punti di forza e di debolezza. Possibili aggiustamenti ed integrazioni."
+  title: Sistemi pensionistici NDC
   instructor:
     - Massimiliano Menzietti
   url: https://phd.uniroma1.it/web/offertaformativaerogataciclo.aspx?l=EN&c=41&i=3544
@@ -1166,7 +1165,7 @@ Mortality forecasting with Artificial Neural Networks and implications for the l
   syllabus: Brevi richiami di tecnica delle assicurazioni sociali. Criticità di un sistema PAYG; equità attuariale e sostenibilità. DB vs DC e NDC. Adeguatezza e solidarietà. Eterogeneità della mortalità. Meccanismi (automatici) di aggiustamento. Combinazione di prestazioni. Progetti di ricerca in corso. Conclusioni, possibili sviluppi, bibliografia
   notes: Corso in collaborazione con l’Università degli Studi di Salerno.
   
-  - id: UniRoma2
+- id: UniRoma2
   university: Università di Roma Tor Vergata
   program: PhD in Economics and Finance
   program_url: https://economia.uniroma2.it/phd/ef/
@@ -1306,6 +1305,7 @@ Mortality forecasting with Artificial Neural Networks and implications for the l
   hours: 6
   period: "2027/28"
   in_person: Y
+  online: N
   syllabus: Il modulo si propone di fornire una conoscenza avanzata dei fondamenti teorici, metodologici e applicativi dell’Analisi Multicriteriale (Multi-Criteria Decision Analysis – MCDA). |
     Il percorso formativo prevede l’analisi di casi di studio e applicazioni in contesti pubblici e organizzativi complessi, con riferimento alla valutazione dell’offerta economicamente più vantaggiosa nelle gare d’appalto pubblico. 
     Le attività didattiche sono integrate dall’uso di software specialistici per l’implementazione di modelli multicriteriali.

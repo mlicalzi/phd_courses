@@ -212,15 +212,15 @@
   program_url: https://corsi.unibs.it/en/phd-aem
   title: Analytical Methods for Economics and Finance
   instructor:
-    - Giorgia Oggioni
-    - Rossana Riccardi
+    - Andrea Bovo
+    - María Ruth Dominguez Martin
   url: https://aem.unibs.it/courses_1
   hours: 24
   period: "Nov.-Dec."
   intensive: N
   in_person: Y
   online: N
-  syllabus: https://drive.google.com/file/d/1wqnALKWaOP6_CJQTvw1ICDFMycRVd4_4/view
+  syllabus: https://drive.google.com/file/d/1IVA8d-mv9hwF29dr22O7U3n8j98qtr5O/view
 
 - id: UniBs
   university: Università di Brescia
@@ -262,7 +262,7 @@
     - Francesco Menoncin
   url: https://aem.unibs.it/courses_1
   hours: 24
-  period: "Feb.-Mar."
+  period: "Mar.-Apr."
   intensive: N
   in_person: Y
   online: N

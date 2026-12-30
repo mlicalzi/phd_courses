@@ -9,10 +9,12 @@ title: PhD Courses | SECS-S06
 
 <h1>PhD Courses</h1>
 
-<p class="intro">{{ intro[0] | escape }}</p>
+<p class="intro">{{ This inventory lists doctoral courses in the SECS-S06 area for the academic year 2026–2027. | escape }}</p>
+<p class="intro">{{ Its aim is to expand the menu of options for the training path of doctoral students. | escape }}</p>
+<p class="intro">{{ Courses are arranged by university and PhD programme, in alphabetical order. | escape }}</p>
 
 <details class="about">
-  <summary>About this inventory</summary>
+  <summary>About</summary>
   {% for p in intro offset: 1 %}<p>{{ p | escape }}</p>{% endfor %}
   <p>Working group: {{ site.data.meta.working_group | join: ', ' | escape }}.</p>
 </details>

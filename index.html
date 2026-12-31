@@ -12,7 +12,7 @@ title: PhD Courses | SECS-S06
 <p class="intro">
   This inventory lists doctoral courses in the SECS-S06 area for the academic year 2026–2027.<br>
   Its aim is to expand the menu of options for the training path of doctoral students.<br>
-  Courses are arranged by university and PhD programme, in alphabetical order.
+  Courses are arranged by university, in alphabetical order by city, and PhD programme.
 </p>
 
 <details class="about">
@@ -42,7 +42,11 @@ title: PhD Courses | SECS-S06
 
 <p id="no-results" class="no-results" hidden>No course matches this search.</p>
 
+{%- comment -%} University sections are ordered by `where`, then by `id` (groups is already sorted by id). The buttons above stay ordered by `id` only. {%- endcomment -%}
+{% assign places = courses | map: 'where' | uniq | sort_natural %}
+{% for place in places %}
 {% for group in groups %}
+{% if group.items.first.where == place %}
 <section id="{{ group.name | slugify }}" class="uni">
   <h2 class="year-heading">{{ group.items.first.university | escape }}</h2>
   {%- comment -%} One block per PhD programme of this university, in file order. Courses without a programme go in an unlabelled block. {%- endcomment -%}
@@ -101,4 +105,6 @@ title: PhD Courses | SECS-S06
   </div>
   {% endfor %}
 </section>
+{% endif %}
+{% endfor %}
 {% endfor %}
